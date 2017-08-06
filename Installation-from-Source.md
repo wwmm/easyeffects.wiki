@@ -43,17 +43,5 @@ sudo glib-compile-schemas /usr/share/glib-2.0/schemas/
 
 If your distribution of choice provides a package you will have to remember to
 remove all the files you just added or it could cause conflicts with the package
-manager. To avoid this headache a better option is running PulseEffects without
-installing it on the system).
-
-## Run PulseEffects without Installing
-
-This will compile the glib schemas and install them in the present working
-directory. With few changes you can then run PulseEffects directly from the
-git repository.
-
-```
-glib-compile-schemas share/glib-2.0/schemas/
-chmod +x pulseeffects
-GSETTINGS_SCHEMA_DIR=share/glib-2.0/schemas/ ./pulseeffects
-```
+manager. To avoid this headache a better option is [running PulseEffects without
+installing it on the system](https://github.com/wwmm/pulseeffects/wiki/Run-Directly-from-Repository#run-without-installing).
