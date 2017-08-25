@@ -28,11 +28,11 @@ git checkout -b add-langcode
 
 You can use a program such as [poedit](https://poedit.net/), which is most likely available in your distribution repositories.
 
-The application should be pretty straight forward to use. Simply choose to add a new translation, based on the pot template file provided as `po/pulseeffects.pot` in the git repository.
+The application should be pretty straight forward to use. When you first launch it, simply choose to add a new translation based upon an existing POT template. You can find the template under `po/pulseeffects.pot` in the git repository.
 
-### Manually
+### Manually (Not recommended)
 
-Alternatively, if you know what you are doing, you could just copy the template, open it in your editor of choice and fill in all lines with `msgstr` in them.
+Alternatively, if you really know what you are doing, you could just copy the template, open it in your editor of choice and fill in all lines with `msgstr` in them. Again, substitute `langcode` with your language code.
 
 ```
 cp po/pulseeffects.pot po/langcode.po
@@ -53,27 +53,14 @@ If you open the file in your text editor of choice you will find a copyright tem
 
 Simply substitute all of the CAPITALIZED letters with the relevant data. If you don't want to expose your email address, a common anti-spam method is to used `_AT_` instead of `@`
 
-## Translate The Desktop Entry File
-
-Don't forget the [desktop entry file](https://standards.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html)! This should be translated as well. You can find it in the git repository under: `share/applications/pulseeffects.desktop`
-
-Copy and translate the following lines:
-```
-GenericName=Audio Enhancer
-Comment=Audio Effects for Pulseaudio Applications
-Keywords=limiter;compressor;reverberation;equalizer;autovolume;
-```
-
-See the existing translations for where to put the language code.
-
-**Some tips**
-
-- Some keywords may not be translatable. In those cases re-use the English string.
-- In some cases it is just as common for people to use the English keyword, as the native one. In those cases both re-use the English one and add the native one.
-- There is nothing that stops a specific translation from having more keywords.
-
 ## Do a Pull Request on Github
 
 This is outside the scope of this guide. Here are some links to GitHub documentation:
 
 - https://help.github.com/articles/about-pull-requests/
+
+## Updating your translations
+
+When developers update PulseEffects there may be new strings or old ones might have changed. If not immediately apparent, it will be when you launch the application and notice that some strings are not translated.
+
+The simplest way to update is to once again open Poedit, then edit your existing translation file. Go to Catalog > Update from POT-file... and select the original template file. Fill in everything like before and do a new pull request.
