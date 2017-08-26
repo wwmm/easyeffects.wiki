@@ -23,7 +23,7 @@ This will compile the glib schemas and install them in the
 present working directory.
 
 ```
-glib-compile-schemas share/glib-2.0/schemas/
+glib-compile-schemas data/
 chmod +x pulseeffects
 ```
 
@@ -32,5 +32,5 @@ chmod +x pulseeffects
 You can now run PulseEffects directly from the git repository.
 
 ```
-GSETTINGS_SCHEMA_DIR=share/glib-2.0/schemas/ ./pulseeffects
+GSETTINGS_SCHEMA_DIR=data/ ./pulseeffects
 ```
