@@ -36,9 +36,19 @@ git checkout v2.1.2
 ## Build & Install
 
 ```
-sudo python3 setup.py install
-sudo cp -r share/* /usr/share/
-sudo glib-compile-schemas /usr/share/glib-2.0/schemas/
+meson _build
+cd _build
+sudo ninja install
+```
+
+### Installing into a specific directory
+
+This is useful if you are creating a package for a distribution. Substitute `$pkgdir` with a directory into which you wish to install the files.
+
+```
+meson _build
+cd _build
+env DESTDIR="$pkgdir" ninja install
 ```
 
 If your distribution of choice provides a package you will have to remember to
