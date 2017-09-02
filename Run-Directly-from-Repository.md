@@ -24,7 +24,7 @@ present working directory.
 
 ```
 glib-compile-schemas data/
-chmod +x pulseeffects
+chmod +x pulseeffects.in
 ```
 
 ## Run PulseEffects
@@ -32,5 +32,5 @@ chmod +x pulseeffects
 You can now run PulseEffects directly from the git repository.
 
 ```
-GSETTINGS_SCHEMA_DIR=data/ ./pulseeffects
+GSETTINGS_SCHEMA_DIR=data/ ./pulseeffects.in
 ```
