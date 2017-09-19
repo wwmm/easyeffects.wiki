@@ -1,0 +1,1 @@
+* --no-window Does not show the main window on startup.
