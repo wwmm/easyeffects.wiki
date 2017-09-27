@@ -13,7 +13,35 @@ Arch Linux includes a package in the AUR, which does build from the latest relea
 Install all dependencies with `dnf`.
 
 ```
-dnf install python3 python-gobject python3-cairo python3-numpy python3-scipy gtk3 gstreamer1 gstreamer1-plugins-good gstreamer1-plugins-bad-free python3-gstreamer1 ladspa-swh-plugins
+dnf install git meson ninja-build
+dnf install gtk3 python3-gobject python3-cairo python3-numpy python3-scipy \
+gstreamer1 gstreamer1-plugins-good gstreamer1-plugins-bad-free python3-gstreamer1 ladspa-swh-plugins
+```
+
+The following dependencies are only required to pass the Meson dependency checks. Specifically the packaged pkg-config files are required by Meson. Once PulseEffects is installed these are no longer required.
+
+```
+dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gstreamer1-plugins-bad-free-devel
+```
+
+### Debian / Ubuntu
+
+Install all dependencies with `apt` or `apt-get`.
+
+#### Debian 10 (Testing) / Ubuntu 17.10 and newer
+
+```
+sudo apt update
+sudo apt install --no-install-recommends git meson ninja-build pkg-config
+sudo apt install --no-install-recommends libgtk-3-0 python3-gi python3-gi-cairo python3-numpy python3-scipy \
+libgstreamer1.0-0 libgstreamer-plugins-good1.0-0 libgstreamer-plugins-bad1.0-0 python3-gst-1.0 swh-plugins
+```
+
+The following dependencies are only required to pass the Meson dependency checks. Specifically the packaged pkg-config files are required by Meson. Once PulseEffects is installed these are no longer required.
+
+```
+sudo apt install --no-install-recommends libgtk-3-dev python-gi-dev python3-cairo-dev \
+libgstreamer1.0-dev libstreamer-plugins-bad1.0-dev
 ```
 
 ## Download
@@ -27,18 +55,17 @@ cd pulseeffects
 
 **Optional:** Select a release
 
-Substitute `v2.1.2` with the [latest release](https://github.com/wwmm/pulseeffects/releases).
+Substitute `v3.0.0` with the [latest release](https://github.com/wwmm/pulseeffects/releases).
 
 ```
-git checkout v2.1.2
+git checkout v3.0.0
 ```
 
 ## Build & Install
 
 ```
-meson _build
-cd _build
-sudo ninja install
+meson _build --prefix=/usr
+sudo ninja -C _build install
 ```
 
 ### Installing into a specific directory
@@ -46,9 +73,8 @@ sudo ninja install
 This is useful if you are creating a package for a distribution. Substitute `$pkgdir` with a directory into which you wish to install the files.
 
 ```
-meson _build
-cd _build
-env DESTDIR="$pkgdir" ninja install
+meson _build --prefix=/usr
+env DESTDIR="$pkgdir" ninja -C _build install
 ```
 
 If your distribution of choice provides a package you will have to remember to
