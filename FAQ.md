@@ -1,0 +1,3 @@
+1. When I try to [install from source](https://github.com/wwmm/pulseeffects/wiki/Installation-from-Source) I get the following error: `wrong parameters to Project(), minimum project name and one language is required`. How do I solve this?
+
+**Answer:** Your version of [Meson](http://mesonbuild.com/index.html) is too old. Try to install the latest one from the [Python Package Index](https://pypi.python.org/pypi/meson/). See the [official instructions for getting meson](http://mesonbuild.com/Getting-meson.html) for more information.
