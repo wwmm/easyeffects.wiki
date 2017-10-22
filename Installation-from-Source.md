@@ -28,6 +28,11 @@ dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gst
 
 Install all dependencies with `apt` or `apt-get`.
 
+
+#### Debian 9 / Ubuntu 17.04 and older
+
+Older Debian based distributions ship with older versions of gstreamer. PulseEffects require Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
+
 #### Debian 10 (Testing) / Ubuntu 17.10 and newer
 
 ```
@@ -67,6 +72,14 @@ git checkout v3.0.0
 meson _build --prefix=/usr
 sudo ninja -C _build install
 ```
+
+**Note:** *If you get the error: `wrong parameters to Project(), minimum project name and one language is required` you need a newer version of Meson. If one is not provided by your distribution you may install a newer one with `pip3`.
+
+```
+pip3 install meson
+```
+
+See the [official instructions for getting meson](http://mesonbuild.com/Getting-meson.html) for more information.
 
 ### Installing into a specific directory
 
