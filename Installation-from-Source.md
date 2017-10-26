@@ -46,7 +46,7 @@ The following dependencies are only required to pass the Meson dependency checks
 
 ```
 sudo apt install --no-install-recommends libgtk-3-dev python-gi-dev python3-cairo-dev \
-libgstreamer1.0-dev libgstreamer-plugins-bad1.0-dev
+libgstreamer1.0-dev libgstreamer-plugins-bad1.0-dev libpulse-dev
 ```
 
 ## Download
