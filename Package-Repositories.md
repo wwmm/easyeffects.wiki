@@ -20,9 +20,12 @@ sudo apt install pulseeffects
 ```
 
 ## Flatpak
-Provided by [AsavarTzeth](https://github.com/AsavarTzeth).
+
+Provided by [Flathub](https://flathub.org/) and maintained by [AsavarTzeth](https://github.com/AsavarTzeth).
+
 ```
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 flatpak install flathub com.github.wwmm.pulseeffects
 ```
-Flatpak sources are here: [https://github.com/flathub/com.github.wwmm.pulseeffects](https://github.com/flathub/com.github.wwmm.pulseeffects)
+
+The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.pulseeffects>
