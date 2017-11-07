@@ -26,15 +26,21 @@ dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gst
 
 ### Debian / Ubuntu
 
-Install all dependencies with `apt` or `apt-get`.
-
-
-#### Debian 9 / Ubuntu 17.04 and older
-
-Older Debian based distributions ship with older versions of gstreamer. PulseEffects require Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
-
 #### Debian 10 (Testing) / Ubuntu 17.10 and newer
 
+##### Building and installing a Debian package
+```
+git clone https://github.com/wwmm/pulseeffects.git
+cd pulseeffects
+mk-build-deps --install debian/control
+debuild -I
+```
+The built debian package will be located in ../pulseeffects_%VERSION%_%ARCH%.deb, install it:
+```
+sudo apt install ../pulseeffects_*.deb
+```
+
+##### Manual installation not using the packaging system
 ```
 sudo apt update
 sudo apt install --no-install-recommends git meson ninja-build pkg-config
@@ -48,6 +54,9 @@ The following dependencies are only required to pass the Meson dependency checks
 sudo apt install --no-install-recommends libgtk-3-dev python-gi-dev python3-cairo-dev \
 libgstreamer1.0-dev libgstreamer-plugins-bad1.0-dev libpulse-dev
 ```
+#### Debian 9 / Ubuntu 17.04 and older
+
+Older Debian based distributions ship with older versions of gstreamer. PulseEffects require Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
 
 ## Download
 
