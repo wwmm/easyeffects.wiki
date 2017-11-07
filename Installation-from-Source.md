@@ -56,7 +56,7 @@ libgstreamer1.0-dev libgstreamer-plugins-bad1.0-dev libpulse-dev
 ```
 #### Debian 9 / Ubuntu 17.04 and older
 
-Older Debian based distributions ship with older versions of gstreamer. PulseEffects require Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
+Older Debian based distributions ship with older versions of gstreamer. PulseEffects requires Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
 
 ## Download
 
