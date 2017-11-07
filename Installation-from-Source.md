@@ -70,7 +70,15 @@ It is possible to build your own Flatpak package, using `flatpak-builder` and a 
 
 Ensure this is installed and available on your system. If it is not installed, you can find detailed installation instructions at http://flatpak.org/getting.
 
-You can find the [PulseEffects manifest](https://github.com/flathub/com.github.wwmm.pulseeffects), patches and other Flatpak specific files on Flathub.
+You can find the [PulseEffects manifest](https://github.com/flathub/com.github.wwmm.pulseeffects), patches and other Flatpak specific files on Flathub. To get them run:
+```
+git clone https://github.com/flathub/com.github.wwmm.pulseeffects.git
+```
+Then
+```
+cd com.github.wwmm.pulseeffects
+```
+and now you can run ```flatpak-builder``` from this directory.
 
 The official [Flatpak documentation](http://docs.flatpak.org/en/latest/introduction.html) best describes the build process. It is recommended that you read this in order to understand the build process. The [Flatpak Builder](http://docs.flatpak.org/en/latest/flatpak-builder.html) section is the most important one. It covers the use of `flatpak-builder` and how to use it with a manifest.
 
