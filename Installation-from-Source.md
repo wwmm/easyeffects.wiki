@@ -28,19 +28,25 @@ dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gst
 
 #### Debian 10 (Testing) / Ubuntu 17.10 and newer
 
-##### Building and installing a Debian package
+##### Building and Installing a Debian Package
+
 ```
 git clone https://github.com/wwmm/pulseeffects.git
 cd pulseeffects
 mk-build-deps --install debian/control
 debuild -I
 ```
+
 The built debian package will be located in ../pulseeffects_%VERSION%_%ARCH%.deb, install it:
+
 ```
 sudo apt install ../pulseeffects_*.deb
 ```
 
-##### Manual installation not using the packaging system
+##### Manual Installation
+
+This does not make use of the Debian packaging system.
+
 ```
 sudo apt update
 sudo apt install --no-install-recommends git meson ninja-build pkg-config
@@ -59,7 +65,14 @@ libgstreamer1.0-dev libgstreamer-plugins-bad1.0-dev libpulse-dev
 Older Debian based distributions ship with older versions of gstreamer. PulseEffects requires Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
 
 ### Flatpak
-Flatpak package sources are here: [https://github.com/flathub/com.github.wwmm.pulseeffects](https://github.com/flathub/com.github.wwmm.pulseeffects)
+
+It is possible to build your own Flatpak package, using `flatpak-builder` and a file, called a manifest.
+
+Ensure this is installed and available on your system. If it is not installed, you can find detailed installation instructions at http://flatpak.org/getting.
+
+You can find the [PulseEffects manifest](https://github.com/flathub/com.github.wwmm.pulseeffects), patches and other Flatpak specific files on Flathub.
+
+The official [Flatpak documentation](http://docs.flatpak.org/en/latest/introduction.html) best describes the build process. It is recommended that you read this in order to understand the build process. The [Flatpak Builder](http://docs.flatpak.org/en/latest/flatpak-builder.html) section is the most important one. It covers the use of `flatpak-builder` and how to use it with a manifest.
 
 ## Download
 
