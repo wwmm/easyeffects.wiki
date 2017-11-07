@@ -18,3 +18,11 @@ echo "deb http://repo.dumalogiya.ru/aptly/public artful main" | sudo tee /etc/ap
 sudo apt update
 sudo apt install pulseeffects
 ```
+
+## Flatpak
+Provided by [AsavarTzeth](https://github.com/AsavarTzeth).
+```
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak install flathub com.github.wwmm.pulseeffects
+```
+Flatpak sources are here: [https://github.com/flathub/com.github.wwmm.pulseeffects](https://github.com/flathub/com.github.wwmm.pulseeffects)
