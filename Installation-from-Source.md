@@ -58,6 +58,9 @@ libgstreamer1.0-dev libgstreamer-plugins-bad1.0-dev libpulse-dev
 
 Older Debian based distributions ship with older versions of gstreamer. PulseEffects requires Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
 
+### Flatpak
+Flatpak package sources are here: [https://github.com/flathub/com.github.wwmm.pulseeffects](https://github.com/flathub/com.github.wwmm.pulseeffects)
+
 ## Download
 
 Clone the git repository.
