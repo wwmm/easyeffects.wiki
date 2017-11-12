@@ -1,4 +1,5 @@
 # Installation from Source
+All commands bellow are expected to be ran under normal user, not root. Where root is needed, sudo is used. If you don't have sudo, than you can execute ```su -``` to become root and execute the needed command under root. ```exit``` to become a normal user again.
 
 ## Distribution Specifics
 
@@ -13,15 +14,15 @@ Arch Linux includes a package in the AUR, which does build from the latest relea
 Install all dependencies with `dnf`.
 
 ```
-dnf install git meson ninja-build
-dnf install gtk3 python3-gobject python3-cairo python3-numpy python3-scipy \
+sudo dnf install git meson ninja-build
+sudo dnf install gtk3 python3-gobject python3-cairo python3-numpy python3-scipy \
 gstreamer1 gstreamer1-plugins-good gstreamer1-plugins-bad-free python3-gstreamer1 ladspa-swh-plugins
 ```
 
 The following dependencies are only required to pass the Meson dependency checks. Specifically the packaged pkg-config files are required by Meson. Once PulseEffects is installed these are no longer required.
 
 ```
-dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gstreamer1-plugins-bad-free-devel
+sudo dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gstreamer1-plugins-bad-free-devel
 ```
 
 ### Debian / Ubuntu
@@ -39,10 +40,11 @@ git clone https://github.com/wwmm/pulseeffects.git
 cd pulseeffects
 git checkout v3.0.7
 ```
-
 *Substitute `v3.0.7` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
 
-Check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.
+If you don't have git (git command not found), install it: ```sudo apt install git```
+
+Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.
 
 ###### 2. Install Build Dependencies
 Install Debian tools, needed for building the package:
@@ -53,12 +55,6 @@ Now lets build and install a dummy package ```pulseeffects-build-deps```, which 
 ```
 sudo mk-build-deps --install debian/control
 ```
-If you want to uninstall the build dependencies, run:
-```
-sudo apt remove pulseeffects-build-deps
-sudo apt autoremove
-```
-
 ###### 3. Build the Package
 
 To build your own package, simply run `debuild` from inside the source tree. `dpkg-buildpackage` options may be given on the command line.
@@ -79,20 +75,18 @@ debuild -i -us -uc
 At this point, you may remove the build dependencies if you wish to save some space. Although if you plan to build every release from source you might as well keep it.
 
 ```
-apt purge pulseeffects-build-deps
-apt autoremove --purge
+sudo apt purge pulseeffects-build-deps
+sudo apt autoremove --purge
 ```
 
 ###### 5. Install the Package
 
-The finished Debian package will be located at `../pulseeffects_%VERSION%_%ARCH%.deb`. You may install it in numerous ways but the most reliable and always available command line method is the following:
-
+The finished Debian package will be located at `../pulseeffects_%VERSION%_%ARCH%.deb`. You may install it in numerous ways but the easiest command line method is the following:
 ```
-dpkg -i ../pulseeffects_*.deb
-apt -f install
+sudo apt install ../pulseeffects_*.deb
 ```
-
-Some alternatives you might consider are `gnome-software` (or equivalent GUI) or `gdebi`. Both  of these will handle any dependencies that may have to be installed, removing the need to cleanup with `apt -f install`.
+Some alternatives you might consider are GUIs `gnome-software` or `gdebi`.
+All these methods will handle any dependencies that may have to be installed.
 
 ##### Manual Installation
 
@@ -164,7 +158,7 @@ sudo ninja -C _build install
 **Note:** *If you get the error: `wrong parameters to Project(), minimum project name and one language is required` you need a newer version of Meson. If one is not provided by your distribution you may install a newer one with `pip3`.
 
 ```
-pip3 install meson
+sudo pip3 install meson
 ```
 
 See the [official instructions for getting meson](http://mesonbuild.com/Getting-meson.html) for more information.
