@@ -1,5 +1,6 @@
 # Installation from Source
-All commands bellow are expected to be ran under normal user, not root. Where root is needed, sudo is used. If you don't have sudo, than you can execute ```su -``` to become root and execute the needed command under root. ```exit``` to become a normal user again.
+
+All commands on this page, unless otherwise specified, are expected to be run as an unprivileged user (not root). Whenever root privileges are necessary, `sudo` will be used. If `sudo` is unavailable you may become root using `su -`, at which point you may execute any command as the root user. Use `exit` to become a normal user again.
 
 ## Distribution Specifics
 
@@ -33,28 +34,32 @@ sudo dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-deve
 
 ###### 1. Clone the Repo
 
-Clone the git repository and checkout the latest supported release. Production packages should never be built from the `master` branch (unless you are building the package for testing PulseEffects locally).
+Clone the git repository and checkout the latest supported release. Unless you are testing the `master` branch of PulseEffects, you also want to checkout the [latest supported release](https://github.com/wwmm/pulseeffects/releases).
 
 ```
 git clone https://github.com/wwmm/pulseeffects.git
 cd pulseeffects
 git checkout v3.0.7
 ```
+
 *Substitute `v3.0.7` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
 
-If you don't have git (git command not found), install it: ```sudo apt install git```
-
-Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.
+*Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.*
 
 ###### 2. Install Build Dependencies
-Install Debian tools, needed for building the package:
+
+Install some Debian tools, needed for building the package.
+
 ```
 sudo apt install devscripts equivs
 ```
-Now lets build and install a dummy package ```pulseeffects-build-deps```, which will depend from all packages, which are needed to build PulseEffects:
+
+Now let's build and install a dummy package `pulseeffects-build-deps`, which will depend on all packages required to build the package.
+
 ```
 sudo mk-build-deps --install debian/control
 ```
+
 ###### 3. Build the Package
 
 To build your own package, simply run `debuild` from inside the source tree. `dpkg-buildpackage` options may be given on the command line.
@@ -62,7 +67,7 @@ To build your own package, simply run `debuild` from inside the source tree. `dp
 Explanation of the options:
 
 - The `-us -uc` flags builds the package without signing it. Since the package maintainer's private key is unavailable the package cannot be signed. Signing is unnecessary, unless a user plans to redistribute their package in their own repository.
-- The `-i` build flag will exclude the .git folder from the generated source tarball.
+- The `-i` flag will exclude the `.git` directory from the generated source tarball.
 
 ```
 debuild -i -us -uc
@@ -82,11 +87,12 @@ sudo apt autoremove --purge
 ###### 5. Install the Package
 
 The finished Debian package will be located at `../pulseeffects_%VERSION%_%ARCH%.deb`. You may install it in numerous ways but the easiest command line method is the following:
+
 ```
 sudo apt install ../pulseeffects_*.deb
 ```
-Some alternatives you might consider are GUIs `gnome-software` or `gdebi`.
-All these methods will handle any dependencies that may have to be installed.
+
+Some graphical alternatives you might consider are `gnome-software` or `gdebi`.
 
 ##### Manual Installation
 
