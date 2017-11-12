@@ -36,6 +36,8 @@ sudo dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-deve
 
 Clone the git repository and checkout the latest supported release. Unless you are testing the `master` branch of PulseEffects, you also want to checkout the [latest supported release](https://github.com/wwmm/pulseeffects/releases).
 
+If you don't already have `git` installed, simply install it with `sudo apt install git`.
+
 ```
 git clone https://github.com/wwmm/pulseeffects.git
 cd pulseeffects
