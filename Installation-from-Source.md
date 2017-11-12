@@ -30,18 +30,58 @@ dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gst
 
 ##### Building and Installing a Debian Package
 
+###### 1. Clone the Repo
+
+Clone the git repository and checkout the latest supported release. Production packages should never be built from the `master` branch.
+
 ```
 git clone https://github.com/wwmm/pulseeffects.git
 cd pulseeffects
+git checkout v3.0.7
+```
+
+*Substitute `v3.0.7` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
+
+###### 2. Install Build Dependencies
+
+```
+apt install devscripts equivs
 mk-build-deps --install debian/control
-debuild -I
 ```
 
-The built debian package will be located in ../pulseeffects_%VERSION%_%ARCH%.deb, install it:
+###### 3. Build the Package
+
+To build your own package, simply run `debuild` from inside the source tree. `dpkg-buildpackage` options may be given on the command line.
+
+Explanation of the options:
+
+- The `-us -uc` flags builds the package without signing it. Since the package maintainer's private key is unavailable the package cannot be signed. Signing is unnecessary, unless a user plans to redistribute their package in their own online repository.
 
 ```
-sudo apt install ../pulseeffects_*.deb
+debuild -i -us -uc
 ```
+
+*See the full `debuild` and `dpkg-buildpackage` manpage for more options.*
+
+###### 4. Remove Build Dependencies (Optional)
+
+At this point, you may remove the build dependencies if you wish to save some space. Although if you plan to build every release from source you might as well keep it.
+
+```
+apt purge pulseeffects-build-deps
+apt autoremove --purge
+```
+
+###### 5. Install the Package
+
+The finished Debian package will be located at `../pulseeffects_%VERSION%_%ARCH%.deb`. You may install it in numerous ways but the most reliable and always available command line method is the following:
+
+```
+dpkg -i ../pulseeffects_*.deb
+apt -f install
+```
+
+Some alternatives you might consider are `gnome-software` (or equivalent GUI) or `gdebi`. Both  of these will handle any dependencies that may have to be installed, removing the need to cleanup with `apt -f install`.
 
 ##### Manual Installation
 
@@ -71,13 +111,17 @@ It is possible to build your own Flatpak package, using `flatpak-builder` and a 
 Ensure this is installed and available on your system. If it is not installed, you can find detailed installation instructions at http://flatpak.org/getting.
 
 You can find the [PulseEffects manifest](https://github.com/flathub/com.github.wwmm.pulseeffects), patches and other Flatpak specific files on Flathub. To get them run:
+
 ```
 git clone https://github.com/flathub/com.github.wwmm.pulseeffects.git
 ```
+
 Then
+
 ```
 cd com.github.wwmm.pulseeffects
 ```
+
 and now you can run ```flatpak-builder``` from this directory.
 
 The official [Flatpak documentation](http://docs.flatpak.org/en/latest/introduction.html) best describes the build process. It is recommended that you read this in order to understand the build process. The [Flatpak Builder](http://docs.flatpak.org/en/latest/flatpak-builder.html) section is the most important one. It covers the use of `flatpak-builder` and how to use it with a manifest.
