@@ -32,7 +32,7 @@ dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gst
 
 ###### 1. Clone the Repo
 
-Clone the git repository and checkout the latest supported release. Production packages should never be built from the `master` branch.
+Clone the git repository and checkout the latest supported release. Production packages should never be built from the `master` branch (unless you are building the package for testing PulseEffects locally).
 
 ```
 git clone https://github.com/wwmm/pulseeffects.git
@@ -42,11 +42,21 @@ git checkout v3.0.7
 
 *Substitute `v3.0.7` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
 
-###### 2. Install Build Dependencies
+Check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.
 
+###### 2. Install Build Dependencies
+Install Debian tools, needed for building the package:
 ```
-apt install devscripts equivs
-mk-build-deps --install debian/control
+sudo apt install devscripts equivs
+```
+Now lets build and install a dummy package ```pulseeffects-build-deps```, which will depend from all packages, which are needed to build PulseEffects:
+```
+sudo mk-build-deps --install debian/control
+```
+If you want to uninstall the build dependencies, run:
+```
+sudo apt remove pulseeffects-build-deps
+sudo apt autoremove
 ```
 
 ###### 3. Build the Package
@@ -55,7 +65,8 @@ To build your own package, simply run `debuild` from inside the source tree. `dp
 
 Explanation of the options:
 
-- The `-us -uc` flags builds the package without signing it. Since the package maintainer's private key is unavailable the package cannot be signed. Signing is unnecessary, unless a user plans to redistribute their package in their own online repository.
+- The `-us -uc` flags builds the package without signing it. Since the package maintainer's private key is unavailable the package cannot be signed. Signing is unnecessary, unless a user plans to redistribute their package in their own repository.
+- The `-i` build flag will exclude the .git folder from the generated source tarball.
 
 ```
 debuild -i -us -uc
