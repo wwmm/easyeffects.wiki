@@ -1,3 +1,7 @@
 1. When I try to [install from source](https://github.com/wwmm/pulseeffects/wiki/Installation-from-Source) I get the following error: `wrong parameters to Project(), minimum project name and one language is required`. How do I solve this?
 
 **Answer:** Your version of [Meson](http://mesonbuild.com/index.html) is too old. Try to install the latest one from the [Python Package Index](https://pypi.python.org/pypi/meson/). See the [official instructions for getting meson](http://mesonbuild.com/Getting-meson.html) for more information.
+
+2. When I run the program and turn on the equalizer there are no level sliders shown, only one long horizontal slider with an ON/OFF switch.
+
+**Answer:** You have Applications highlighted on the left of the screen and therefore have the main output volume control and the main ON/OFF switch for PulseEffects shown. To show for example the Equalizer controls, you must click on the WORD Equalizer on the left, then it may be activated with it's switch.
