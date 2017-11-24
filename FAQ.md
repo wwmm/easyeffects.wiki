@@ -4,4 +4,5 @@
 
 2. When I run the program and turn on the equalizer there are no level sliders shown, only one long horizontal slider with an ON/OFF switch.
 
-**Answer:** You have Applications highlighted on the left of the screen and therefore have the main output volume control and the main ON/OFF switch for PulseEffects shown. To show for example the Equalizer controls, you must click on the WORD Equalizer on the left, then it may be activated with it's switch.
+**Answer:** You have Applications highlighted on the left of the screen and therefore have the volume control for the current running audio application and it's ON/OFF switch shown.
+To show for example the Equalizer controls, you must click on the WORD Equalizer on the left, then it may be activated with it's switch.
