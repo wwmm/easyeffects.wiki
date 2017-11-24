@@ -1,6 +1,6 @@
 # Package Repositories
 
-This page contains information about community and distribution maintained packages and repositories. Here you will find more details instructions on how to install a distribution package.
+This page contains information about community and distribution maintained packages and repositories. Here you will find more detailed instructions on how to install a distribution package.
 
 Please note that anyone can create a repository and add the necessary information to this wiki page. The PulseEffects developer(s) cannot guarantee the security of these repositories, or that they are still maintained.
 
