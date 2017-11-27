@@ -19,6 +19,14 @@ sudo apt update
 sudo apt install pulseeffects
 ```
 
+## Gentoo
+
+Packages provided by [prometheanfire](https://github.com/prometheanfire).
+
+```
+emerge media-sound/pulseeffects
+```
+
 ## Flatpak
 
 Provided by [Flathub](https://flathub.org/) and maintained by [AsavarTzeth](https://github.com/AsavarTzeth).
