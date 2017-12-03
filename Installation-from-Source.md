@@ -23,7 +23,7 @@ gstreamer1 gstreamer1-plugins-good gstreamer1-plugins-bad-free python3-gstreamer
 The following dependencies are only required to pass the Meson dependency checks. Specifically the packaged pkg-config files are required by Meson. Once PulseEffects is installed these are no longer required.
 
 ```
-sudo dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gstreamer1-plugins-bad-free-devel
+sudo dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gstreamer1-plugins-bad-free-devel pulseaudio-libs-devel
 ```
 
 ### Debian / Ubuntu
