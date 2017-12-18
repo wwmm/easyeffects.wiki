@@ -9,4 +9,4 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 3. I have no sound in KDE.
 
-**Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicts with PulseEffects. This issue will be fixed in the next Pulseaudio's version but until then you will have to unload this module before running PulseEffects `pactl unload-module module-device-manager`.
+**Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicts with PulseEffects. This issue will be fixed in the next Pulseaudio's version (probably version 11.2) but until then you will have to unload this module before running PulseEffects `pactl unload-module module-device-manager`.
