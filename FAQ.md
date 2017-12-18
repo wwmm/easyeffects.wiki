@@ -6,3 +6,7 @@
 
 **Answer:** You have Applications highlighted on the left of the screen and therefore have the volume control for the current running audio application and it's ON/OFF switch shown.  
 To show for example the Equalizer controls, you must click on the WORD Equalizer on the left.
+
+3. I have no sound in KDE.
+
+**Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicts with PulseEffects. This issue will be fixed in the next Pulseaudio's version but until then you will have to unload this module before running PulseEffects `pactl unload-module module-device-manager`.
