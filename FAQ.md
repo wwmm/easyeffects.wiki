@@ -2,7 +2,7 @@
 
 **Answer:** Your version of [Meson](http://mesonbuild.com/index.html) is too old. Try to install the latest one from the [Python Package Index](https://pypi.python.org/pypi/meson/). See the [official instructions for getting meson](http://mesonbuild.com/Getting-meson.html) for more information.
 
-2. When I run the program and turn on the equalizer there are no level sliders shown, only one long horizontal slider with an ON/OFF switch.
+2. In PulseEffects versions older than 3.1.0 when I run the program and turn on the equalizer there are no level sliders shown, only one long horizontal slider with an ON/OFF switch.
 
 **Answer:** You have Applications highlighted on the left of the screen and therefore have the volume control for the current running audio application and it's ON/OFF switch shown.  
 To show for example the Equalizer controls, you must click on the WORD Equalizer on the left.
