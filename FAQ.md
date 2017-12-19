@@ -9,7 +9,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 3. I have no sound in KDE.
 
-**Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicts with PulseEffects. See #99. This issue will be fixed in the next Pulseaudio's version (probably version 11.2) but until then you will have to unload this module before running PulseEffects `pactl unload-module module-device-manager`.
+**Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicts with PulseEffects. See [#99](https://github.com/wwmm/pulseeffects/issues/99). This issue will be fixed in the next Pulseaudio's version (probably version 11.2) but until then you will have to unload this module before running PulseEffects `pactl unload-module module-device-manager`.
 
 4. I have Lilv and Calf Studio plugins installed but the Bass Enhancer and Exciter do not work.
 
