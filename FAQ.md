@@ -11,6 +11,6 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicts with PulseEffects. See [#99](https://github.com/wwmm/pulseeffects/issues/99). This issue will be fixed in the next Pulseaudio's version (probably version 11.2) but until then you will have to unload this module before running PulseEffects `pactl unload-module module-device-manager`.
 
-4. I have Lilv, Calf Studio and ZamAudio plugins installed but the Bass Enhancer, the Exciter and the Maximizer do not work.
+4. I have Lilv and Calf Studio installed but the Bass Enhancer and the Exciter do not work.
 
-**Answer:** Delete the folder `~/.cache/gstreamer-1.0`
+**Answer:** Delete the folder `~/.cache/gstreamer-1.0`. Note: this should be fixed in Gstreamer 1.13.1
