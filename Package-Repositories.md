@@ -37,3 +37,7 @@ flatpak install flathub com.github.wwmm.pulseeffects
 ```
 
 The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.pulseeffects>
+
+## Mageia
+
+PulseEffects will be available in the Mageia repositories from Mageia 7 onwards and may be installed directly from the Mageia Control Center.
