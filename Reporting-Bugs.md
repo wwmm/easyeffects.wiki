@@ -1,6 +1,6 @@
 When reporting bugs provide the following information if possible:
 
 1. Messages printed by PulseEffects when executed from command line.
-2. The output of the command `pactl list modules short`.
+2. The output of the command `pactl list short`.
 3. The output of the command `pacmd list-sinks`.
 4. Screenshots of Pavucontrol tabs.
