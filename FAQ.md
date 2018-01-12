@@ -7,10 +7,18 @@
 **Answer:** You have Applications highlighted on the left of the screen and therefore have the volume control for the current running audio application and it's ON/OFF switch shown.  
 To show for example the Equalizer controls, you must click on the WORD Equalizer on the left.
 
-3. I have no sound in KDE.
+3. I have no sound in KDE although I can see the spectrum and the level meters changing.
 
 **Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicts with PulseEffects. See [#99](https://github.com/wwmm/pulseeffects/issues/99). This issue will be fixed in the next Pulseaudio's version (probably version 11.2) but until then you will have to unload this module before running PulseEffects `pactl unload-module module-device-manager`.
 
-4. I have Lilv and Calf Studio installed but the Bass Enhancer and the Exciter do not work.
+4. I do not use KDE but I also have no sound.
+
+**Answer:** Unload the module `module-switch-on-connect`. See [#99](https://github.com/wwmm/pulseeffects/issues/99) to know why. This issue will be fixed in the next Pulseaudio's version (probably version 11.2) but until then you will have to unload this module before running PulseEffects `pactl unload-module module-switch-on-connect`.
+
+5. PulseEffects suddenly became the default output device.
+
+**Answer:** Unload the module `module-switch-on-connect`.
+
+6. I have Lilv and Calf Studio installed but the Bass Enhancer and the Exciter do not work.
 
 **Answer:** Delete the folder `~/.cache/gstreamer-1.0`. Note: this should be fixed in Gstreamer 1.13.1
