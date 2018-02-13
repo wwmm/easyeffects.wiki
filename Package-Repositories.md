@@ -12,9 +12,16 @@ If you are having any issues that you suspect are specific to your installation 
 
 Packages provided by [mikhailnov](https://github.com/mikhailnov).
 
+To install PulseEffects on Ubuntu >= 17.10 (17.10, 18.04 etc.) and Mint >= 19 do:
 ```
-wget -q -O- http://repo.dumalogiya.ru/keys/mikhailnov_pub.gpg | sudo apt-key add -
-echo "deb http://repo.dumalogiya.ru/aptly/public artful main" | sudo tee /etc/apt/sources.list.d/dumalogiya-artful.list
+sudo add-apt-repository ppa:mikhailnov/pulseeffects -y
+sudo apt update
+sudo apt install pulseeffects
+```
+These package should be compatible with recent releases of Debian/Deepin and other Debian-based distributions. To install PulseEffects on Debian/Deepin:
+```
+echo "deb http://ppa.launchpad.net/mikhailnov/pulseeffects/ubuntu bionic main" | sudo tee /etc/apt/sources.list.d/mikhailnov-ubuntu-pulseeffects-bionic.list
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys FE3AE55CF74041EAA3F0AD10D5B19A73A8ECB754 
 sudo apt update
 sudo apt install pulseeffects
 ```
