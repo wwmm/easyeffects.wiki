@@ -12,7 +12,7 @@ If you are having any issues that you suspect are specific to your installation 
 
 Packages provided by [mikhailnov](https://github.com/mikhailnov).
 
-To install PulseEffects on **Ubuntu >= 17.10** (17.10, 18.04 etc.) and **Mint** >= 19 do:
+To install PulseEffects on **Ubuntu** >= 17.10 (17.10, 18.04 etc.) and **Mint** >= 19 do:
 ```
 sudo add-apt-repository ppa:mikhailnov/pulseeffects -y
 sudo apt update
