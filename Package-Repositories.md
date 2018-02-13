@@ -8,7 +8,7 @@ If you are having any issues that you suspect are specific to your installation 
 
 ## Debian / Ubuntu
 
-### Ubuntu 17.10 and Newer
+### Ubuntu 17.10 and Newer, Debian 9 and Newer
 
 Packages provided by [mikhailnov](https://github.com/mikhailnov).
 
