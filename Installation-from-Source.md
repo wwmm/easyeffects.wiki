@@ -41,10 +41,10 @@ If you don't already have `git` installed, simply install it with `sudo apt inst
 ```
 git clone https://github.com/wwmm/pulseeffects.git
 cd pulseeffects
-git checkout v3.0.7
+git checkout v3.2.3
 ```
 
-*Substitute `v3.0.7` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
+*Substitute `v3.2.3` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
 
 *Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.*
 
