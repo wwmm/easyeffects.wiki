@@ -22,3 +22,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 6. I have Lilv and Calf Studio installed but the Bass Enhancer and the Exciter do not work.
 
 **Answer:** Delete the folder `~/.cache/gstreamer-1.0`. Note: this should be fixed in Gstreamer 1.13.1
+
+7. Dark app theme doesn't work on KDE
+
+**Answer:** Go to System Settings -> Application Style -> Gnome Application Style (GTK). Check the GTK themes to your theme of choice, PulseEffects will follow the theme you set here. Then reboot and open PulseEffects, it should match that theme.
