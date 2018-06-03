@@ -11,10 +11,10 @@ cd pulseeffects
 
 **Optional:** Select a release
 
-Substitute `v2.1.2` with the [latest release](https://github.com/wwmm/pulseeffects/releases).
+Substitute `v4.0.0` with the [latest release](https://github.com/wwmm/pulseeffects/releases).
 
 ```
-git checkout v2.1.2
+git checkout v4.0.0
 ```
 
 ## Compile Schemas & Make Executable
