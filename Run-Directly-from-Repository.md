@@ -19,12 +19,13 @@ git checkout v2.1.2
 
 ## Compile Schemas & Make Executable
 
-This will compile the glib schemas and install them in the
-present working directory.
+This will compile the glib schemas and generate PulseEffects executable:
 
 ```
 glib-compile-schemas data/
-chmod +x pulseeffects.in
+meson _build
+cd _build
+ninja
 ```
 
 ## Run PulseEffects
@@ -32,5 +33,5 @@ chmod +x pulseeffects.in
 You can now run PulseEffects directly from the git repository.
 
 ```
-GSETTINGS_SCHEMA_DIR=data/ ./pulseeffects.in
+GSETTINGS_SCHEMA_DIR=data ./_build/src/pulseeffects
 ```
