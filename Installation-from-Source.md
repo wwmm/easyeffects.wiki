@@ -16,7 +16,8 @@ Install all dependencies with `dnf`.
 
 ```
 sudo dnf install git meson ninja-build gtk3 python3-gobject python3-cairo python3-numpy python3-scipy \
-gstreamer1 gstreamer1-plugins-good gstreamer1-plugins-bad-free python3-gstreamer1 ladspa-swh-plugins
+gstreamer1 gstreamer1-plugins-good gstreamer1-plugins-bad-free python3-gstreamer1 ladspa-swh-plugins \
+ladspa-calf-plugins
 ```
 
 The following dependencies are only required to pass the Meson dependency checks and build PulseEffects. Specifically the packaged pkg-config files are required by Meson. Once PulseEffects is installed these are no longer required.
