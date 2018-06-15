@@ -8,20 +8,21 @@ If you are having any issues that you suspect are specific to your installation 
 
 ## Debian / Ubuntu
 
-### Ubuntu 17.10 and Newer, Debian 9 and Newer
+### Ubuntu 18.04 and Newer, Debian 9 and Newer
 
 Packages provided by [mikhailnov](https://github.com/mikhailnov).
 
-To install PulseEffects on **Ubuntu** >= 17.10 (17.10, 18.04 etc.) and **Mint** >= 19 do:
+To install PulseEffects on **Ubuntu** >= 18.04 (18.04, 18.10 etc.) and **Mint** >= 19 do:
 ```
 sudo add-apt-repository ppa:mikhailnov/pulseeffects -y
 sudo apt update
 sudo apt install pulseeffects
 ```
-These package should be compatible with recent releases of **Debian/Deepin** and other Debian-based distributions. To install PulseEffects on Debian/Deepin:
+These package _should_ be compatible with recent releases of **Debian/Deepin** and other Debian-based distributions. To install PulseEffects on Debian/Deepin:
 ```
 echo "deb http://ppa.launchpad.net/mikhailnov/pulseeffects/ubuntu bionic main" | sudo tee /etc/apt/sources.list.d/mikhailnov-ubuntu-pulseeffects-bionic.list
 sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys FE3AE55CF74041EAA3F0AD10D5B19A73A8ECB754 
+echo -e "Package: * \nPin: release o=LP-PPA-mikhailnov-pulseeffects \nPin-Priority: 1" | sudo tee /etc/preferences.d/mikhailnov-ubuntu-pulseeffects-ppa
 sudo apt update
 sudo apt install pulseeffects
 ```
