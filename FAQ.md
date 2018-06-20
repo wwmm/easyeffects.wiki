@@ -38,3 +38,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 **Question 7**. Dark app theme doesn't work on KDE
 
 **Answer:** Go to System Settings -> Application Style -> Gnome Application Style (GTK). Check the GTK themes to your theme of choice, PulseEffects will follow the theme you set here. Then reboot and open PulseEffects, it should match that theme.
+
+**Question 8**. Whenever PulseEffects alternates between the playing and the paused state there is a memory leak
+
+**Answer:** This is a bug in the Calf Limiter. I reported it to Calf developers and they fixed the leak [https://github.com/calf-studio-gear/calf/issues/180#issuecomment-398786960](https://github.com/calf-studio-gear/calf/issues/180#issuecomment-398786960). But until they release the next version you will have to use a package built directly from git.
