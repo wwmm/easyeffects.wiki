@@ -37,7 +37,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 7**. Dark app theme doesn't work on KDE
 
-**Answer:** Go to System Settings -> Application Style -> Gnome Application Style (GTK). Check the GTK themes to your theme of choice, PulseEffects will follow the theme you set here. Then reboot and open PulseEffects, it should match that theme.
+**Answer:** Go to System Settings -> Application Style -> Gnome Application Style (GTK). Check the GTK themes to your theme of choice, PulseEffects will follow the theme you set here. Then reboot and open PulseEffects, it should match that theme. However, if you do not wish to have a dark theme as a global default for GTK, you can alternatively use a light theme that comes with a dark pair (e.g. Breeze and its pair Breeze Dark). This will enable PulseEffects to toggle the dark mode on. 
 
 **Question 8**. Whenever PulseEffects alternates between the playing and the paused state there is a memory leak
 
