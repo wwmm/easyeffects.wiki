@@ -1,4 +1,6 @@
-When reporting bugs provide the following information if possible:
+#When reporting bugs provide the following information if possible
+
+##Basic Logs
 
 1. Distribution and Desktop Environment.
 2. PulseEffects version and how you installed it.
@@ -9,3 +11,16 @@ When reporting bugs provide the following information if possible:
 7. The output of the command `pacmd list-sources`.
 8. The output of the command `pacmd list-source-outputs`.
 9. Screenshots of Pavucontrol tabs.
+
+##Advanced Logs
+
+It is no always that we need this information. Consider it a last resort in case none of the basic information
+helps to solve the problem.
+
+1. Increase the number of lines your terminal is able to show
+2. Execute pacmd in a terminal
+3. Now you are inside pacmd command line. Execute set-log-level 4
+Close Pavucontrol if it is open
+4. In another terminal execute sudo journalctl -fb | grep -i pulse
+5. Start PulseEffects and do what is necessary for the problems to happen. You should see lots of lines whenever an audio related action like volume changes is done
+6. Save the lines printed by journaltcl to a file
