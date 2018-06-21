@@ -14,7 +14,7 @@
 
 ## Advanced Logs
 
-It is no always that we need this information. Consider it a last resort in case none of the basic information
+It is not always that we need this information. Consider it a last resort in case none of the basic information
 helps to solve the problem.
 
 1. Increase the number of lines your terminal is able to show
