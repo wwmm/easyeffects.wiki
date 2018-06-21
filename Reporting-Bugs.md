@@ -18,9 +18,9 @@ It is not always that we need this information. Consider it a last resort in cas
 helps to solve the problem.
 
 1. Increase the number of lines your terminal is able to show
-2. Execute pacmd in a terminal
-3. Now you are inside pacmd command line. Execute set-log-level 4
-Close Pavucontrol if it is open
-4. In another terminal execute sudo journalctl -fb | grep -i pulse
-5. Start PulseEffects and do what is necessary for the problems to happen. You should see lots of lines whenever an audio related action like volume changes is done
-6. Save the lines printed by journaltcl to a file
+2. Execute `pacmd` in a terminal
+3. Now you are inside pacmd command line. Execute `set-log-level 4`
+4. Close `Pavucontrol` if it is open
+5. In another terminal execute `sudo journalctl -fb | grep -i pulse`
+6. Start `PulseEffects` and do what is necessary for the problems to happen. You should see lots of lines whenever an audio related action like volume changes is done
+7. Save the lines printed by `journaltcl` to a file
