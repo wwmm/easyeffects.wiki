@@ -1,6 +1,6 @@
-#When reporting bugs provide the following information if possible
+# When reporting bugs provide the following information if possible
 
-##Basic Logs
+## Basic Logs
 
 1. Distribution and Desktop Environment.
 2. PulseEffects version and how you installed it.
@@ -12,7 +12,7 @@
 8. The output of the command `pacmd list-source-outputs`.
 9. Screenshots of Pavucontrol tabs.
 
-##Advanced Logs
+## Advanced Logs
 
 It is no always that we need this information. Consider it a last resort in case none of the basic information
 helps to solve the problem.
