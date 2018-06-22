@@ -22,7 +22,7 @@ git checkout v4.0.0
 This will compile the glib schemas and generate PulseEffects executable:
 
 ```
-glib-compile-schemas data/
+glib-compile-schemas data/schemas
 meson _build
 cd _build
 ninja
@@ -33,5 +33,5 @@ ninja
 You can now run PulseEffects directly from the git repository.
 
 ```
-GSETTINGS_SCHEMA_DIR=data ./_build/src/pulseeffects
+GSETTINGS_SCHEMA_DIR=data/schemas ./_build/src/pulseeffects
 ```
