@@ -45,4 +45,4 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 8**. I can not enable effects for applications when using Deepin.
 
-**Answer** Try to disable audio from dconf (com.deepin.dde.daemon) and restart Deepin. See [#240](https://github.com/wwmm/pulseeffects/issues/240)
+**Answer:** Try to disable audio from dconf (com.deepin.dde.daemon) and restart Deepin. See [#240](https://github.com/wwmm/pulseeffects/issues/240)
