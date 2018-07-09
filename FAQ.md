@@ -13,13 +13,13 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 3**. I have no sound in KDE although I can see the spectrum and the level meters changing.
 
-**Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicts with PulseEffects. See [#99](https://github.com/wwmm/pulseeffects/issues/99). This issue will be fixed in the next Pulseaudio's version (probably version 12) but until then you will have to unload this module before running PulseEffects `pactl unload-module module-device-manager`.
+**Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicted with PulseEffects in the past. See [#99](https://github.com/wwmm/pulseeffects/issues/99). This issue has been fixed in PulseAudio version 12 but if you are using an older version you will have to unload this module before running PulseEffects: `pactl unload-module module-device-manager`.
 
 ---
 
 **Question 4**. I do not use KDE but I also have no sound.
 
-**Answer:** Unload the module `module-switch-on-connect`. See [#99](https://github.com/wwmm/pulseeffects/issues/99) to know why. This issue will be fixed in the next Pulseaudio's version (probably version 12) but until then you will have to unload this module before running PulseEffects `pactl unload-module module-switch-on-connect`.
+**Answer:** Unload the module `module-switch-on-connect`. See [#99](https://github.com/wwmm/pulseeffects/issues/99) to know why. This issue has been fixed in PulseAudio version 12 but if you are using an older version you will have to unload this module before running PulseEffects: `pactl unload-module module-switch-on-connect`.
 
 ---
 
