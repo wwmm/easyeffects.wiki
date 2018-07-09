@@ -39,10 +39,20 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Answer:** Go to System Settings -> Application Style -> Gnome Application Style (GTK). Check the GTK themes to your theme of choice, PulseEffects will follow the theme you set here. Then reboot and open PulseEffects, it should match that theme. However, if you do not wish to have a dark theme as a global default for GTK, you can alternatively use a light theme that comes with a dark pair (e.g. Breeze and its pair Breeze Dark). This will enable PulseEffects to toggle the dark mode on. 
 
+---
+
 **Question 8**. Whenever PulseEffects alternates between the playing and the paused state there is a memory leak
 
 **Answer:** This is a bug in the Calf Limiter. I reported it to Calf developers and they fixed the leak [https://github.com/calf-studio-gear/calf/issues/180#issuecomment-398786960](https://github.com/calf-studio-gear/calf/issues/180#issuecomment-398786960). But until they release the next version you will have to use a package built directly from git.
 
-**Question 8**. I can not enable effects for applications when using Deepin.
+---
+
+**Question 9**. I can not enable effects for applications when using Deepin.
 
 **Answer:** Try to disable audio from dconf (com.deepin.dde.daemon) and restart Deepin. See [#240](https://github.com/wwmm/pulseeffects/issues/240)
+
+--- 
+
+**Question 10** - I don't want to use the CSD (Client Side Decoration) that comes with PulseEffects. 
+
+**Answer:** You can install or compile [gtk3-nocsd](https://github.com/PCMan/gtk3-nocsd). You will still have the issue of having two windows titles so to solve this you can apply [this hack](https://github.com/PCMan/gtk3-nocsd/issues/19).
