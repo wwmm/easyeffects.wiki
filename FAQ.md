@@ -55,4 +55,4 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 10** - I don't want to use the CSD (Client Side Decoration) that comes with PulseEffects. 
 
-**Answer:** You can install or compile [gtk3-nocsd](https://github.com/PCMan/gtk3-nocsd). You will still have the issue of having two windows titles so to solve this you can apply [this hack](https://github.com/PCMan/gtk3-nocsd/issues/19).
+**Answer:** You can install or compile [gtk3-nocsd](https://github.com/PCMan/gtk3-nocsd). You will still have the issue of having two windows titles so to solve this you can apply [this hack](https://github.com/PCMan/gtk3-nocsd/issues/19#issuecomment-399982109).
