@@ -33,5 +33,5 @@ ninja
 You can now run PulseEffects directly from the git repository.
 
 ```
-GSETTINGS_SCHEMA_DIR=data/schemas ./_build/src/pulseeffects
+GST_PLUGIN_PATH_1_0=src/convolver/ GSETTINGS_SCHEMA_DIR=data/schemas ./_build/src/pulseeffects
 ```
