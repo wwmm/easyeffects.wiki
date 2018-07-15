@@ -48,6 +48,8 @@ git checkout v3.2.3
 
 *Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.*
 
+Note that newest versions may not be buildable because debian specs are updated a bit later than other code.
+
 ###### 2. Install Build Dependencies
 
 Install some Debian tools, needed for building the package.
@@ -91,7 +93,7 @@ sudo apt autoremove --purge
 The finished Debian package will be located at `../pulseeffects_%VERSION%_%ARCH%.deb`. You may install it in numerous ways but the easiest command line method is the following:
 
 ```
-sudo apt install ../pulseeffects_*.deb
+sudo apt install ../pulseeffects_*.deb ../gstreamer1.0-convolver-pulseeffects_*.deb
 ```
 
 Some graphical alternatives you might consider are `gnome-software` or `gdebi`.
