@@ -41,10 +41,10 @@ If you don't already have `git` installed, simply install it with `sudo apt inst
 ```
 git clone https://github.com/wwmm/pulseeffects.git
 cd pulseeffects
-git checkout v3.2.3
+git checkout v4.1.9
 ```
 
-*Substitute `v3.2.3` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
+*Substitute `v4.1.9` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
 
 *Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.*
 
@@ -93,7 +93,7 @@ sudo apt autoremove --purge
 The finished Debian package will be located at `../pulseeffects_%VERSION%_%ARCH%.deb`. You may install it in numerous ways but the easiest command line method is the following:
 
 ```
-sudo apt install ../pulseeffects_*.deb ../gstreamer1.0-convolver-pulseeffects_*.deb
+sudo apt install ../*pulseeffects*.deb
 ```
 
 Some graphical alternatives you might consider are `gnome-software` or `gdebi`.
