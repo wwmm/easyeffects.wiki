@@ -84,8 +84,7 @@ debuild -i -us -uc
 At this point, you may remove the build dependencies if you wish to save some space. Although if you plan to build every release from source you might as well keep it.
 
 ```
-sudo apt purge pulseeffects-build-deps
-sudo apt autoremove --purge
+sudo apt autoremove --purge pulseeffects-build-deps
 ```
 
 ###### 5. Install the Package
