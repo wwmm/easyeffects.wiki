@@ -12,7 +12,7 @@ Arch Linux includes a package in the AUR, which does build from the latest relea
 
 ### Debian / Ubuntu
 
-#### Debian 10 (Testing) / Ubuntu 17.10 and newer
+#### Debian 10 (Testing) / Ubuntu 18.04 and newer
 
 ##### Building and Installing a Debian Package
 
@@ -73,17 +73,15 @@ sudo apt autoremove --purge pulseeffects-build-deps
 
 ###### 5. Install the Package
 
-The finished Debian package will be located at `../pulseeffects_%VERSION%_%ARCH%.deb`. You may install it in numerous ways but the easiest command line method is the following:
+Build makes 3 deb packages located one directory bellow. Install all of them:
 
 ```
 sudo apt install ../*pulseeffects*.deb
 ```
 
-Some graphical alternatives you might consider are `gnome-software` or `gdebi`.
+#### Debian <= 9 / Ubuntu <= 17.10
 
-#### Debian 9 / Ubuntu 17.04 and older
-
-Older Debian based distributions ship with older versions of gstreamer. PulseEffects requires Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
+Old Debians and Ubuntus have old libraries, and PulseEffects cannot be compiled. Try using Flatpak or upgrading your distribution.
 
 ### Fedora
 
