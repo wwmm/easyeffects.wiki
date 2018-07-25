@@ -12,7 +12,7 @@ Arch Linux includes a package in the AUR, which does build from the latest relea
 
 ### Debian / Ubuntu
 
-#### Debian 10 (Testing) / Ubuntu 18.04 and newer
+#### Debian >= 10 / Ubuntu >= 18.04
 
 ##### Building and Installing a Debian Package
 
