@@ -98,23 +98,6 @@ sudo apt install ../*pulseeffects*.deb
 
 Some graphical alternatives you might consider are `gnome-software` or `gdebi`.
 
-##### Manual Installation
-
-This does not make use of the Debian packaging system.
-
-```
-sudo apt update
-sudo apt install --no-install-recommends git meson ninja-build pkg-config
-sudo apt install --no-install-recommends libgtk-3-0 python3-gi python3-gi-cairo python3-numpy python3-scipy \
-libgstreamer1.0-0 libgstreamer-plugins-good1.0-0 libgstreamer-plugins-bad1.0-0 python3-gst-1.0 swh-plugins
-```
-
-The following dependencies are only required to pass the Meson dependency checks. Specifically the packaged pkg-config files are required by Meson. Once PulseEffects is installed these are no longer required.
-
-```
-sudo apt install --no-install-recommends libgtk-3-dev python-gi-dev python3-cairo-dev \
-libgstreamer1.0-dev libgstreamer-plugins-bad1.0-dev libpulse-dev
-```
 #### Debian 9 / Ubuntu 17.04 and older
 
 Older Debian based distributions ship with older versions of gstreamer. PulseEffects requires Gstreamer 1.12 or above to work. Using a newer version of your distribution is the recommended solution.
