@@ -15,9 +15,10 @@ Packages provided by [mikhailnov](https://github.com/mikhailnov).
 To install PulseEffects on **Ubuntu** >= 18.04 (18.04, 18.10 etc.) and **Mint** >= 19 do:
 ```
 sudo add-apt-repository ppa:mikhailnov/pulseeffects -y
-sudo apt update
-sudo apt install pulseeffects
+sudo apt install pulseeffects pulseaudio
 ```
+PulseAudio >=12 is recommended (see [issue #99](https://github.com/wwmm/pulseeffects/issues/99)). It will be installed from this PPA. Ubuntu's patches are ported from Ubuntu 18.10 to 18.04.
+
 These package _should_, but **probably won't** be compatible with recent releases of **Debian/Deepin** and other Debian-based distributions. To try installing PulseEffects on Debian/Deepin:
 ```
 echo "deb http://ppa.launchpad.net/mikhailnov/pulseeffects/ubuntu bionic main" | sudo tee /etc/apt/sources.list.d/mikhailnov-ubuntu-pulseeffects-bionic.list
