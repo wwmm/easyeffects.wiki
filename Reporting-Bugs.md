@@ -15,11 +15,12 @@
 ### Long Messages
 
 Sometimes the log messages can be long and a simple copy and paste in the comment will force everybody scroll a lot in the browser. In order to avoid this I suggest that you either attach the logs in a txt file or use the following tags:
-
+```
 <details>
 <summary> Short title </summary>
 put the logs here
 </details>
+```
 
 ## Advanced Logs
 
