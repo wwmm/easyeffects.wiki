@@ -21,6 +21,11 @@ Sometimes the log messages can be long and a simple copy and paste in the commen
 put the logs here
 </details>
 ```
+This is how they will look like in the comment:
+<details>
+<summary> Short title </summary>
+put the logs here
+</details>
 
 ## Advanced Logs
 
