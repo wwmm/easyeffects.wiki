@@ -12,7 +12,7 @@
 8. The output of the command `pacmd list-source-outputs`.
 9. Screenshots of Pavucontrol tabs.
 
-Sometimes the log messages can be long and a simple copy and paste in the comment will force everybody scroll a lot in the browser. In order to avoid this I suggest that you attach the logs in a txt file or use the following tags when pasting the log in he comment:
+Sometimes the log messages can be long and a simple copy and paste in the comment will force everybody to scroll a lot in the browser. In order to avoid this I suggest that you attach the logs in a txt file or use the following tags when pasting the log in he comment:
 ```
 <details>
 <summary> Short title </summary>
