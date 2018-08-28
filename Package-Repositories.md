@@ -15,7 +15,7 @@ Packages provided by [mikhailnov](https://github.com/mikhailnov).
 To install PulseEffects on **Ubuntu** >= 18.04 (18.04, 18.10 etc.) and **Mint** >= 19 do:
 ```
 sudo add-apt-repository ppa:mikhailnov/pulseeffects -y
-sudo apt install pulseeffects pulseaudio
+sudo apt install pulseeffects pulseaudio --install-recommends
 ```
 PulseAudio >=12 is recommended (see [issue #99](https://github.com/wwmm/pulseeffects/issues/99)). It will be installed from this PPA. Ubuntu's patches are ported from Ubuntu 18.10 to 18.04.
 
