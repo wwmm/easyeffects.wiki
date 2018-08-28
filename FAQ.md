@@ -43,7 +43,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 8**. Whenever PulseEffects alternates between the playing and the paused state there is a memory leak
 
-**Answer:** This is a bug in the Calf Limiter. I reported it to Calf developers and they fixed the leak [https://github.com/calf-studio-gear/calf/issues/180#issuecomment-398786960](https://github.com/calf-studio-gear/calf/issues/180#issuecomment-398786960). But until they release the next version you will have to use a package built directly from git.
+**Answer:** This is a bug in the Calf Limiter. It was fixed in Calf `0.90.1`
 
 ---
 
