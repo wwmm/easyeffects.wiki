@@ -3,7 +3,7 @@
 ## Basic Logs
 
 1. Distribution and Desktop Environment.
-2. How you installed PulseEffects(Flatpak or native package).
+2. How you installed PulseEffects (Flatpak or native package).
 3. Messages printed by PulseEffects when executed from command line in debug mode `G_MESSAGES_DEBUG=pulseeffects pulseeffects`.
 4. The output of the command `pactl list short`.
 5. The output of the command `pacmd list-sinks`.
