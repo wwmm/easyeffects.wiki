@@ -56,3 +56,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 **Question 10** - I don't want to use the CSD (Client Side Decoration) that comes with PulseEffects. 
 
 **Answer:** You can install or compile [gtk3-nocsd](https://github.com/PCMan/gtk3-nocsd). You will still have the issue of having two windows titles so to solve this you can apply [this hack](https://github.com/PCMan/gtk3-nocsd/issues/19#issuecomment-399982109).
+
+**Question 11** - After an upgrade PulseEffects stopped working. It crashs in the startup with a segfault
+
+**Answer:** - This could be caused by a configuration problem. It is not clear yet why this is happening to some users after an upgrade. The command `dconf reset -f /com/github/wwmm/pulseeffects/` will reset PulseEffects configurations and may fix this.
