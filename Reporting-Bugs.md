@@ -19,9 +19,9 @@ Sometimes the log messages can be long and a simple copy and paste in the commen
 <details>
 <summary> Short title </summary>
 
-` ``` `
+`````
 put the logs here
-` ``` `
+`````
 
 </details>
 ```
