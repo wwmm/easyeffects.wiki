@@ -19,9 +19,7 @@ Sometimes the log messages can be long and a simple copy and paste in the commen
 <details>
 <summary> Short title </summary>
 
-```
 put the logs here
-```
 
 </details>
 ```
@@ -30,6 +28,15 @@ This is how they will look like in the comment:
 <summary> Short title </summary>
 put the logs here
 </details>
+
+<pre>
+Some basic Git commands are:
+```
+git status
+git add
+git commit
+```
+</pre>
 
 ## Advanced Logs
 
