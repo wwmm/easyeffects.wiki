@@ -15,28 +15,21 @@
 `dconf dump /com/github/wwmm/pulseeffects/ > pesettings.txt`
 
 Sometimes the log messages can be long and a simple copy and paste in the comment will force everybody to scroll a lot in the browser. In order to avoid this I suggest that you attach the logs in a txt file or use the following tags when pasting the log in he comment:
-```
+<pre>
 <details>
 <summary> Short title </summary>
 
+```
 put the logs here
+```
 
 </details>
-```
+</pre>
 This is how they will look like in the comment:
 <details>
 <summary> Short title </summary>
 put the logs here
 </details>
-
-<pre>
-Some basic Git commands are:
-```
-git status
-git add
-git commit
-```
-</pre>
 
 ## Advanced Logs
 
