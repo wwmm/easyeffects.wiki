@@ -10,8 +10,9 @@
 6. The output of the command `pacmd list-sink-inputs`.
 7. The output of the command `pacmd list-sources`.
 8. The output of the command `pacmd list-source-outputs`.
-9. Screenshots of Pavucontrol tabs.
-10. PulseEffects settings. You can save them to a file using the command 
+9. The output of the command `pulseaudio --dump-conf`.
+10. Screenshots of Pavucontrol tabs.
+11. PulseEffects settings. You can save them to a file using the command 
 `dconf dump /com/github/wwmm/pulseeffects/ > pesettings.txt`
 
 Sometimes the log messages can be long and a simple copy and paste in the comment will force everybody to scroll a lot in the browser. In order to avoid this I suggest that you attach the logs in a txt file or use the following tags when pasting the log in he comment:
