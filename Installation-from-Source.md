@@ -6,9 +6,7 @@ All commands on this page, unless otherwise specified, are expected to be run as
 
 ### Arch Linux
 
-Arch Linux includes a package in the AUR, which does build from the latest release.
-
-[https://aur.archlinux.org/packages/pulseeffects/](https://aur.archlinux.org/packages/pulseeffects/)
+Arch Linux includes a package in [Community](https://www.archlinux.org/packages/community/x86_64/pulseeffects/) Repository. Run `sudo pacman -Sy pulseeffects` to install it.
 
 ### Debian / Ubuntu
 
