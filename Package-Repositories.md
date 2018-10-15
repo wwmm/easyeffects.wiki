@@ -6,6 +6,13 @@ Please note that anyone can create a repository and add the necessary informatio
 
 If you are having any issues that you suspect are specific to your installation method, please contact the respective package maintainer, as listed on this page.
 
+## Arch Linux
+
+To install pulseeffects on Arch, run:
+```
+sudo pacman -Sy pulseeffects
+```
+
 ## Debian / Ubuntu
 
 ### Ubuntu 18.04 and Newer, Debian 9 and Newer
