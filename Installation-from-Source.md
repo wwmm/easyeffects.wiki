@@ -6,7 +6,7 @@ All commands on this page, unless otherwise specified, are expected to be run as
 
 ### Arch Linux
 
-Arch Linux includes a package and PKGBUILD in [Community](https://www.archlinux.org/packages/community/x86_64/pulseeffects/) Repository.
+Arch Linux includes a [package and PKGBUILD](https://www.archlinux.org/packages/community/x86_64/pulseeffects/) in Community Repository.
 
 Run `sudo pacman -Sy pulseeffects` to install binary package.
 
