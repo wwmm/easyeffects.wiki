@@ -60,3 +60,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 **Question 11** - After an upgrade PulseEffects stopped working. It crashs in the startup with a segfault
 
 **Answer:** This could be caused by a configuration problem. It is not clear yet why this is happening to some users after an upgrade. The command `dconf reset -f /com/github/wwmm/pulseeffects/` will reset PulseEffects configurations and may fix this.
+
+**Question 12** - After turning on efects for an application my master volume is set to 100 %
+
+**Answer:** Take a look at the output of the command `pulseaudio --dump-conf` and see if you have the option `flat-volumes` set to `yes` instead of `no`. For more information take a look at [#346](https://github.com/wwmm/pulseeffects/issues/346#issuecomment-432396724).
