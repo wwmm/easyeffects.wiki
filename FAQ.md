@@ -57,10 +57,20 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Answer:** You can install or compile [gtk3-nocsd](https://github.com/PCMan/gtk3-nocsd). You will still have the issue of having two windows titles so to solve this you can apply [this hack](https://github.com/PCMan/gtk3-nocsd/issues/19#issuecomment-399982109).
 
+---
+
 **Question 11** - After an upgrade PulseEffects stopped working. It crashs in the startup with a segfault
 
 **Answer:** This could be caused by a configuration problem. It is not clear yet why this is happening to some users after an upgrade. The command `dconf reset -f /com/github/wwmm/pulseeffects/` will reset PulseEffects configurations and may fix this.
 
+---
+
 **Question 12** - After turning on efects for an application my master volume is set to 100 %
 
 **Answer:** Take a look at the output of the command `pulseaudio --dump-conf` and see if you have the option `flat-volumes` set to `yes` instead of `no`. For more information take a look at [#346](https://github.com/wwmm/pulseeffects/issues/346#issuecomment-432396724).
+
+---
+
+**Question 13** - Segmentation fault after upgrading pulseaudio on ubuntu
+
+**Answer:** It seems that upgrading from pulseaudio 11 to 12 does not correctly replace the binary or does not update the libpath (see https://github.com/wwmm/pulseeffects/issues/365#issuecomment-436574941 for more details. If this problem affects you first remove the binary with `sudo rm /usr/bin/pulseaudio` then force a reinstall with `sudo apt install --reinstall pulseaudio`. After that reboot the system and pulseeffects should launch.
