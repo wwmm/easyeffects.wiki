@@ -64,7 +64,7 @@ Then install `systemd-coredump`:
 
 `pulseeffects`, reproduce the segfault
 
-```coredumpctl -o /tmp/pa372.coredump dump /usr/bin/pulseeffects```
+```coredumpctl -o /tmp/pe372.coredump dump /usr/bin/pulseeffects```
 
-The file ` /tmp/pa372.coredump` will be your coredump.  
-The file will be around 350 MB, but if you tun `xz -9 --threads=0 /tmp/pa372.coredump`, you will get the file `/tmp/pa372.coredump.xz` around 3.5 MB.
+The file ` /tmp/pe372.coredump` will be your coredump.  
+The file will be around 350 MB, but if you tun `xz -9 --threads=0 /tmp/pe372.coredump`, you will get the file `/tmp/pe372.coredump.xz` around 3.5 MB.
