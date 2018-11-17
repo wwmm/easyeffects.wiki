@@ -47,7 +47,7 @@ helps to solve the problem.
 
 ## Getting Coredumps
 
-Coredumps maybe useful when PulseEffects is crashing with a segmentation fault. To get them run the command `sudo coredumpctl list`. This should show an output like this:
+Coredumps may be useful when PulseEffects is crashing with a segmentation fault. To get them run the command `sudo coredumpctl list`. This should show an output like this:
 ```
 TIME                            PID   UID   GID SIG COREFILE  EXE
 Sat 2018-10-13 17:58:21 -03   16527  1000  1000  11 present   /usr/bin/nautilus
