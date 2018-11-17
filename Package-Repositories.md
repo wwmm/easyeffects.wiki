@@ -27,6 +27,8 @@ sudo apt install pulseeffects pulseaudio --install-recommends
 ```
 PulseAudio >=12 is recommended (see [issue #99](https://github.com/wwmm/pulseeffects/issues/99)). It will be installed from this PPA. Ubuntu's patches are ported from Ubuntu 18.10 to 18.04.
 
+**Restart the user session or reboot after this, because PulseAudio will be upgraded, and it may cause problems if you don't restart.**
+
 These package _should_, but **probably won't** be compatible with recent releases of **Debian/Deepin** and other Debian-based distributions. To try installing PulseEffects on Debian/Deepin:
 ```
 echo "deb http://ppa.launchpad.net/mikhailnov/pulseeffects/ubuntu bionic main" | sudo tee /etc/apt/sources.list.d/mikhailnov-ubuntu-pulseeffects-bionic.list
