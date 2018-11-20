@@ -25,7 +25,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 5**. PulseEffects suddenly became the default output device.
 
-**Answer:** Unload the module `module-switch-on-connect` or switch manually in `pavucontrol` or use PulseAudio ⩾ 12, where this bug is fixed. If you are using Ubuntu and want to install PulseAudio 12, see [this](https://github.com/wwmm/pulseeffects/issues/99#issuecomment-401398712).
+**Answer:** Unload the module `module-switch-on-connect` or switch manually in `pavucontrol` or use PulseAudio ⩾ 12, where this bug is fixed. If you are using Ubuntu, PulseAudio 12 in the [PulseEffects PPA](https://github.com/wwmm/pulseeffects/wiki/Package-Repositories#debian--ubuntu).
 
 ---
 
