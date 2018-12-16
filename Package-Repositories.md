@@ -10,7 +10,7 @@ If you are having any issues that you suspect are specific to your installation 
 
 To install [pulseeffects](https://www.archlinux.org/packages/community/x86_64/pulseeffects/) on Arch, run:
 ```
-sudo pacman -Sy pulseeffects
+sudo pacman -S pulseeffects
 ```
 
 ## Debian / Ubuntu
