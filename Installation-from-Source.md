@@ -32,6 +32,8 @@ git checkout v4.2.0
 
 *Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.*
 
+If you've made any changes, including `debian/changelog`, run `git add` to stage them in git, otherwise build deb will fail. You may run`git reset` after building the deb to unstage those changes in git.
+
 Note that newest versions may not be buildable because debian specs are updated a bit later than other code.
 
 ###### 2. Install Build Dependencies
