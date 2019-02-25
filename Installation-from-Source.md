@@ -107,7 +107,7 @@ sudo dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-deve
 
 It is possible to build your own Flatpak package, using `flatpak-builder` and a file, called a manifest.
 
-Ensure this is installed and available on your system. If it is not installed, you can find detailed installation instructions at http://flatpak.org/getting.
+Ensure this is installed and available on your system. If it is not installed, you can find detailed installation instructions at https://flatpak.org/setup/.
 
 You can find the [PulseEffects manifest](https://github.com/flathub/com.github.wwmm.pulseeffects), patches and other Flatpak specific files on Flathub. To get them run:
 
