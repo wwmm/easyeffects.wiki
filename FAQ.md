@@ -74,3 +74,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 **Question 13** - Segmentation fault after upgrading pulseaudio on ubuntu
 
 **Answer:** It seems that upgrading from pulseaudio 11 to 12 does not correctly replace the binary or does not update the libpath (see https://github.com/wwmm/pulseeffects/issues/365#issuecomment-436574941 for more details. If this problem affects you first remove the binary with `sudo rm /usr/bin/pulseaudio` then force a reinstall with `sudo apt install --reinstall pulseaudio`. After that reboot the system and pulseeffects should launch.
+
+**Question 14** - PulseEffects is available in my language, but I see it in English. Where do I can switch language?
+
+**Answer:** You are probably using PulseEffects under Plasma 5 desktop environment. Sometimes Plasma makes a little mess with locale settings. Just delete ~/.config/plasma-locale-settings.sh and restart the session.
