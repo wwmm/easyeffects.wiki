@@ -35,13 +35,13 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 ---
 
-**Question 7**. Dark app theme doesn't work on KDE
+**Question 7**. Dark app theme doesn't work on KDE.
 
 **Answer:** Go to System Settings -> Application Style -> Gnome Application Style (GTK). Check the GTK themes to your theme of choice, PulseEffects will follow the theme you set here. Then reboot and open PulseEffects, it should match that theme. However, if you do not wish to have a dark theme as a global default for GTK, you can alternatively use a light theme that comes with a dark pair (e.g. Breeze and its pair Breeze Dark). This will enable PulseEffects to toggle the dark mode on. 
 
 ---
 
-**Question 8**. Whenever PulseEffects alternates between the playing and the paused state there is a memory leak
+**Question 8**. Whenever PulseEffects alternates between the playing and the paused state there is a memory leak.
 
 **Answer:** This is a bug in the Calf Limiter. It was fixed in Calf `0.90.1`
 
@@ -55,28 +55,34 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 10** - I don't want to use the CSD (Client Side Decoration) that comes with PulseEffects. 
 
-**Answer:** You can install or compile [gtk3-nocsd](https://github.com/PCMan/gtk3-nocsd). You will still have the issue of having two windows titles so to solve this you can apply [this hack](https://github.com/PCMan/gtk3-nocsd/issues/19#issuecomment-399982109).
+**Answer:** You can install or compile [gtk3-nocsd](https://github.com/PCMan/gtk3-nocsd). You will still have the issue of having two windows titles so to solve this you can add `headerbar .title {color: transparent;}` into `~/.config/gtk-3.0/gtk.css`.
 
 ---
 
-**Question 11** - After an upgrade PulseEffects stopped working. It crashs in the startup with a segfault
+**Question 11** - I'm fine with CSD, but I'd like to get shadow or border around PulseEffects window in Plasma Desktop.
+
+**Answer:** It's not possible to show a shadow for GTK CSD apps in Plasma Desktop, but you can draw a border adding `decoration {border: 1px solid black;}` into `~/.config/gtk-3.0/gtk.css`. You can also increase border size changing pixel value and use a custom color replacing `black` with another [css color name](https://www.w3schools.com/cssref/css_colors.asp). 
+
+---
+
+**Question 12** - After an upgrade PulseEffects stopped working. It crashs in the startup with a segfault.
 
 **Answer:** This could be caused by a configuration problem. It is not clear yet why this is happening to some users after an upgrade. The command `dconf reset -f /com/github/wwmm/pulseeffects/` will reset PulseEffects configurations and may fix this.
 
 ---
 
-**Question 12** - After turning on efects for an application my master volume is set to 100 %
+**Question 13** - After turning on efects for an application my master volume is set to 100 %.
 
 **Answer:** Take a look at the output of the command `pulseaudio --dump-conf` and see if you have the option `flat-volumes` set to `yes` instead of `no`. For more information take a look at [#346](https://github.com/wwmm/pulseeffects/issues/346#issuecomment-432396724).
 
 ---
 
-**Question 13** - Segmentation fault after upgrading pulseaudio on ubuntu
+**Question 14** - Segmentation fault after upgrading pulseaudio on ubuntu.
 
 **Answer:** It seems that upgrading from pulseaudio 11 to 12 does not correctly replace the binary or does not update the libpath (see https://github.com/wwmm/pulseeffects/issues/365#issuecomment-436574941 for more details. If this problem affects you first remove the binary with `sudo rm /usr/bin/pulseaudio` then force a reinstall with `sudo apt install --reinstall pulseaudio`. After that reboot the system and pulseeffects should launch.
 
 ---
 
-**Question 14** - PulseEffects is available in my language, but I see it in English. Where do I can switch language?
+**Question 15** - PulseEffects is available in my language, but I see it in English. Where do I can switch language?
 
 **Answer:** You are probably using PulseEffects under Plasma 5 desktop environment. Sometimes Plasma makes a little mess with locale settings. Just delete `~/.config/plasma-locale-settings.sh` and restart the session.
