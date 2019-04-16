@@ -13,7 +13,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 3**. I have no sound in KDE although I can see the spectrum and the level meters changing.
 
-**Answer:** KDE needs Pulseaudio's module `module-device-manager` that conflicted with PulseEffects in the past. See [#99](https://github.com/wwmm/pulseeffects/issues/99). This issue has been fixed in PulseAudio version 12 but if you are using an older version you will have to unload this module before running PulseEffects: `pactl unload-module module-device-manager`.
+**Answer:** KDE needs PulseAudio's module `module-device-manager` that conflicted with PulseEffects in the past. See [#99](https://github.com/wwmm/pulseeffects/issues/99). This issue has been fixed in PulseAudio version 12 but if you are using an older version you will have to unload this module before running PulseEffects: `pactl unload-module module-device-manager`.
 
 ---
 
@@ -61,25 +61,25 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 11** - I'm fine with CSD, but I'd like to get shadow or border around PulseEffects window in Plasma Desktop.
 
-**Answer:** It's not possible to show a shadow for GTK CSD apps in Plasma Desktop, but you can draw a border adding `decoration {border: 1px solid black;}` into `~/.config/gtk-3.0/gtk.css`. You can also increase border size changing pixel value and use a custom color replacing `black` with another [css color name](https://www.w3schools.com/cssref/css_colors.asp). 
+**Answer:** It's not possible to show a shadow for GTK CSD apps in Plasma Desktop, but you can draw a border adding `decoration {border: 1px solid black;}` into `~/.config/gtk-3.0/gtk.css`. You can also increase border size changing pixel value and use a custom color replacing `black` with another [CSS color name](https://www.w3schools.com/cssref/css_colors.asp). 
 
 ---
 
-**Question 12** - After an upgrade PulseEffects stopped working. It crashs in the startup with a segfault.
+**Question 12** - After an upgrade PulseEffects stopped working. It crashes in the startup with a segfault.
 
 **Answer:** This could be caused by a configuration problem. It is not clear yet why this is happening to some users after an upgrade. The command `dconf reset -f /com/github/wwmm/pulseeffects/` will reset PulseEffects configurations and may fix this.
 
 ---
 
-**Question 13** - After turning on efects for an application my master volume is set to 100 %.
+**Question 13** - After turning on effects for an application my master volume is set to 100 %.
 
 **Answer:** Take a look at the output of the command `pulseaudio --dump-conf` and see if you have the option `flat-volumes` set to `yes` instead of `no`. For more information take a look at [#346](https://github.com/wwmm/pulseeffects/issues/346#issuecomment-432396724).
 
 ---
 
-**Question 14** - Segmentation fault after upgrading pulseaudio on ubuntu.
+**Question 14** - Segmentation fault after upgrading PulseAudio on Ubuntu.
 
-**Answer:** It seems that upgrading from pulseaudio 11 to 12 does not correctly replace the binary or does not update the libpath (see https://github.com/wwmm/pulseeffects/issues/365#issuecomment-436574941 for more details. If this problem affects you first remove the binary with `sudo rm /usr/bin/pulseaudio` then force a reinstall with `sudo apt install --reinstall pulseaudio`. After that reboot the system and pulseeffects should launch.
+**Answer:** It seems that upgrading from PulseAudio 11 to 12 does not correctly replace the binary or does not update the libpath (see [here](https://github.com/wwmm/pulseeffects/issues/365#issuecomment-436574941) for more details). If this problem affects you first remove the binary with `sudo rm /usr/bin/pulseaudio` then force a reinstall with `sudo apt install --reinstall pulseaudio`. After that reboot the system and pulseeffects should launch.
 
 ---
 
