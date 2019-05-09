@@ -1,0 +1,1 @@
+The pulse effect equalizer sliders do not appear exactly, 30 bands are not visible.
