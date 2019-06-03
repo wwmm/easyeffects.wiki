@@ -63,4 +63,24 @@ This is outside the scope of this guide. Here are some links to GitHub documenta
 
 When developers update PulseEffects there may be new strings or old ones might have changed. If not immediately apparent, it will be when you launch the application and notice that some strings are not translated.
 
+### Using Poedit
 The simplest way to update is to once again open Poedit, then edit your existing translation file. Go to Catalog > Update from POT-file... and select the original template file. Fill in everything like before and do a new pull request.
+
+### Manually
+When adding new English labels to the interface the translation template has to be regenerated:
+```
+meson _build
+cd _build
+ninja pulseeffects-pot
+```
+Now you have to update each translation file with the changes in the new template:
+```
+ninja pulseeffects-update-po
+```
+
+A similar procedure has to be done when updating the help:
+```
+cd build_folder
+ninja help-pulseeffects-pot
+ninja help-pulseeffects-update-po
+```
