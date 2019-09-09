@@ -15,6 +15,15 @@ sudo pacman -S pulseeffects
 
 ## Debian / Ubuntu
 
+### Ubuntu 19.10 and Newer, Debian 11 and Newer
+
+Maintained inside Debian main repository by [hosiet](https://github.com/hosiet).
+
+To install [pulseeffects](https://tracker.debian.org/pkg/pulseeffects) on latest Debian-based systems, run:
+```
+sudo apt install pulseeffects
+```
+
 ### Ubuntu 18.04 and Newer, Debian 9 and Newer
 
 Packages provided by [mikhailnov](https://github.com/mikhailnov).
