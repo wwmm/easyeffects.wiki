@@ -69,3 +69,13 @@ The Flatpak manifest can be found here: <https://github.com/flathub/com.github.w
 ## Mageia
 
 PulseEffects will be available in the Mageia repositories from Mageia 7 onwards and may be installed directly from the Mageia Control Center.
+
+## CRUX
+
+PulseEffects is in the contrib repository, which needs to be activated on a clean install.
+```
+mv /etc/ports/contrib.rsync.inactive /etc/ports/contrib.rsync
+ports -u contrib
+prt-get depinst pulseeffects
+```
+Due to the nature of [CRUX](https://crux.nu), you might need to check the optional dependencies in the Pkgfile and install those when needed.
