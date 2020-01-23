@@ -5,6 +5,7 @@ Starting from PulseEffects version 4, the preset format changed to JSON, so old 
 Below is a list of repositories containing some presets:
 - https://github.com/JackHack96/PulseEffects-Presets
 - https://github.com/rkdhanda/PulseEffects-Preset
+- https://github.com/Digitalone1/PulseEffects-Presets
 
 Below is a list of repositories containing **old** presets (PulseEffects version <=3)
 - https://github.com/swag4swag/PulseEffects-Presets
