@@ -25,10 +25,10 @@ If you don't already have `git` installed, simply install it with `sudo apt inst
 ```
 git clone https://github.com/wwmm/pulseeffects.git
 cd pulseeffects
-git checkout v4.2.0
+git checkout v4.7.2
 ```
 
-*Substitute `v4.2.0` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
+*Substitute `v4.7.2` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
 
 *Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.*
 
@@ -42,6 +42,12 @@ Install some Debian tools, needed for building the package.
 
 ```
 sudo apt install devscripts equivs
+```
+
+Boost >= 1.72 is needed to build PulseEffects >= 4.7.2. If you are building on Ubuntu < 20.10, you will not find boost 1.72 in official repositories. You may add an [additional repository](https://launchpad.net/~mikhailnov/+archive/ubuntu/pulseeffects) where all build dependencies are available:
+
+```
+sudo add-apt-repository ppa:mikhailnov/pulseeffects
 ```
 
 Now let's build and install a dummy package `pulseeffects-build-deps`, which will depend on all packages required to build the package.
