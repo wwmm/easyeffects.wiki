@@ -7,6 +7,7 @@ Below is a list of repositories containing some presets:
 - https://github.com/rkdhanda/PulseEffects-Preset
 - https://github.com/Digitalone1/PulseEffects-Presets
 - https://github.com/eedeidk/PulseAudio-IRSs
+- https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581
 
 Below is a list of repositories containing **old** presets (PulseEffects version <=3)
 - https://github.com/swag4swag/PulseEffects-Presets
