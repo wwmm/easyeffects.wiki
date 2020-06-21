@@ -7,7 +7,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/rkdhanda/PulseEffects-Preset
 - https://github.com/Digitalone1/PulseEffects-Presets
 - https://github.com/eedeidk/PulseAudio-IRSs
-- https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (2.1 speakers, tested on Z333)
+- https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (2.1, tested on Z333)
 - https://github.com/Weeb-Linux/BambooSound
 
 Below is a list of repositories containing some presets (for input - microphone):
