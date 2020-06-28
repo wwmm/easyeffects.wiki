@@ -7,11 +7,11 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/rkdhanda/PulseEffects-Preset
 - https://github.com/Digitalone1/PulseEffects-Presets
 - https://github.com/eedeidk/PulseAudio-IRSs
-- https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (2.1, tested on Z333)
+- https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (music preset, tested on Z333)
 - https://github.com/Weeb-Linux/BambooSound
 
 Below is a list of repositories containing some presets (for input - microphone):
-- https://gist.github.com/Mlocik97/86661e6a6cba0128b0dbcf80b29bea0f (Dell laptops)
+- https://gist.github.com/Mlocik97/86661e6a6cba0128b0dbcf80b29bea0f (laptops integrated mic)
 
 Below is a list of repositories containing **old** presets (PulseEffects version <=3)
 - https://github.com/swag4swag/PulseEffects-Presets
