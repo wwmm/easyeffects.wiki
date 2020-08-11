@@ -9,6 +9,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/eedeidk/PulseAudio-IRSs
 - https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (music preset, tested on Z333)
 - https://github.com/Weeb-Linux/BambooSound
+- https://github.com/qbarbosa/PulseEffects-Presets (music preset in gaming headset)
 
 Below is a list of repositories containing some presets (for input - microphone):
 - https://gist.github.com/Mlocik97/03c87007af2a4af4ffc2f464e1e2b640 (laptops integrated mic)
