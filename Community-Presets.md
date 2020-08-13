@@ -5,7 +5,7 @@ Starting from PulseEffects version 4, the preset format changed to JSON, so old 
 Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/JackHack96/PulseEffects-Presets
 - https://github.com/rkdhanda/PulseEffects-Preset
-- https://github.com/Digitalone1/PulseEffects-Presets (Normalizer + EQ)
+- https://github.com/Digitalone1/PulseEffects-Presets (Loudness Equalizer)
 - https://github.com/eedeidk/PulseAudio-IRSs
 - https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (music preset, tested on Z333)
 - https://github.com/Weeb-Linux/BambooSound
