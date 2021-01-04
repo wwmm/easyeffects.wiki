@@ -86,3 +86,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 **Question 15** - PulseEffects is available in my language, but I see it in English. Where do I can switch language?
 
 **Answer:** You are probably using PulseEffects under Plasma 5 desktop environment. Sometimes Plasma makes a little mess with locale settings. Just delete `~/.config/plasma-locale-settings.sh` and restart the session.
+
+**Question 16** - How to disable PulseEffects config when using headphones?
+
+**Answer:** There is a non optimal way of achieving this. One solution is to create a preset where all plugins are disabled and click on the preset autoloading button (the middle button with a curved arrows icon) while the headphones are plugged in. As long as it is activated while the target device is selected as default, the corresponding preset should be automatically loaded whenever this device becomes the default again. The downside is that PulseEffects pipeline will still be processing the application output and introducing some latency.
