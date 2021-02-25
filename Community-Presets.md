@@ -11,6 +11,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/Weeb-Linux/BambooSound
 - https://github.com/qbarbosa/PulseEffects-Presets (music preset in gaming headset)
 - https://github.com/nick87720z/pulseeffect-dev-preset (device correction presets)
+- https://github.com/herobrine30396/Pulseeffects-music-EQ (Crisp sound and bass-boosted)
 
 Below is a list of repositories containing some presets (for input - microphone):
 - https://gist.github.com/Mlocik97/03c87007af2a4af4ffc2f464e1e2b640 (laptops integrated mic)
