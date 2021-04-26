@@ -93,20 +93,8 @@ Old Debians and Ubuntus have old libraries, and PulseEffects cannot be compiled.
 
 ### Fedora
 
-**Note**: Fedora instructions are old and may not work.
-
-Install all dependencies with `dnf`.
-
 ```
-sudo dnf install git meson ninja-build gtk3 python3-gobject python3-cairo python3-numpy python3-scipy \
-gstreamer1 gstreamer1-plugins-good gstreamer1-plugins-bad-free python3-gstreamer1 ladspa-swh-plugins \
-ladspa-calf-plugins
-```
-
-The following dependencies are only required to pass the Meson dependency checks and build PulseEffects. Specifically the packaged pkg-config files are required by Meson. Once PulseEffects is installed these are no longer required.
-
-```
-sudo dnf install gtk3-devel pygobject3-devel python3-cairo-devel gstreamer1-devel gstreamer1-plugins-bad-free-devel pulseaudio-libs-devel glibmm24-devel gtkmm30-devel boost-devel
+sudo dnf builddep pulseeffects
 ```
 
 ### Flatpak
