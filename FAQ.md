@@ -94,3 +94,7 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 **Answer:** There is a non optimal way of achieving this. One solution is to create a preset where all plugins are disabled and click on the preset autoloading button (the middle button with a curved arrows icon) while the headphones are plugged in. As long as it is activated while the target device is selected as default, the corresponding preset should be automatically loaded whenever this device becomes the default again. The downside is that PulseEffects pipeline will still be processing the application output and introducing some latency.
 
 ---
+
+**Question 17** - Input processing does not apply to Firefox - how to enable it?
+
+**Answer:** See [this](https://github.com/wwmm/pulseeffects/issues/957#issuecomment-830640221) comment. When Firefox asks which input device to use, choose "PulseEffects Source", and check to remember your choice, so that you don't have to bother doing this again.
