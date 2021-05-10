@@ -97,4 +97,4 @@ To show for example the Equalizer controls, you must click on the WORD Equalizer
 
 **Question 17** - Input processing does not apply to Firefox - how to enable it?
 
-**Answer:** See [this](https://github.com/wwmm/pulseeffects/issues/957#issuecomment-830640221) comment. When Firefox asks which input device to use, choose "PulseEffects Source", and check to remember your choice, so that you don't have to bother doing this again.
+**Answer:** See [this](https://github.com/wwmm/pulseeffects/issues/957#issuecomment-830640221) comment. When Firefox asks which input device to use, choose "PulseEffects Source". Don't check "Remember this device", otherwise, the next time something uses your microphone, it'll use the default non-processed input, rather than PulsEffects Source.
