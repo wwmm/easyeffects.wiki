@@ -3,6 +3,7 @@ If you are a casual user simply searching for some bass boost, or you don't want
 Starting from PulseEffects version 4, the preset format changed to JSON, so old presets can't be used.
 
 Below is a list of repositories containing some presets (for output - speakers):
+- https://github.com/jaakkopasanen/AutoEq (collection of EQ presets for over 2500 headphones, to tune your headphones to Harman target)
 - https://github.com/JackHack96/PulseEffects-Presets
 - https://github.com/rkdhanda/PulseEffects-Preset
 - https://github.com/Digitalone1/PulseEffects-Presets (Loudness Equalizer)
