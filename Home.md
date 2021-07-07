@@ -1,1 +1,1 @@
-Welcome to the pulseeffects wiki!
+Welcome to the EasyEffects wiki!
