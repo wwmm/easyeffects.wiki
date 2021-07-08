@@ -1,11 +1,12 @@
-If you are a casual user simply searching for some bass boost, or you don't want to dive in the thousand of thousand options that PulseEffects offers, you'll be happy knowing that some users has created some presets, and maybe you could find the one you are searching for.
-
-Starting from PulseEffects version 4, the preset format changed to JSON, so old presets can't be used.
+If you are a casual user simply searching for some bass boost, or you don't want to dive in the thousand of thousand options that EasyEffects offers, you'll be happy knowing that some users has created some presets, and maybe you could find the one you are searching for.
 
 Below is a list of repositories containing some presets (for output - speakers):
+- https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
+
+The following are the presets for Legacy PulseEffects (for output - speakers):
 - https://github.com/JackHack96/PulseEffects-Presets
 - https://github.com/rkdhanda/PulseEffects-Preset
-- https://github.com/Digitalone1/PulseEffects-Presets (Loudness Equalizer)
+- https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
 - https://github.com/eedeidk/PulseAudio-IRSs
 - https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (music preset, tested on Z333)
 - https://github.com/Weeb-Linux/BambooSound
@@ -16,9 +17,9 @@ Below is a list of repositories containing some presets (for output - speakers):
 Below is a list of repositories containing some presets (for input - microphone):
 - https://gist.github.com/Mlocik97/03c87007af2a4af4ffc2f464e1e2b640 (laptops integrated mic)
 
-Below is a list of repositories containing **old** presets (PulseEffects version <=3)
+Below is a list of repositories containing **very old** presets (PulseEffects version <=3)
 - https://github.com/swag4swag/PulseEffects-Presets
 - https://github.com/gconcon/PulseEffects-presets
 
 # Installation
-Just copy the `.preset` files into the `PulseEffects` directory you can find in the local `config` directory. Obviously the location of that directory depends on how you installed PulseEffects. If you installed it through Flatpak, you can find it in `~/.var/app/com.github.wwmm.pulseeffects/config/PulseEffects`, or if you used the PPA for Ubuntu (or the AUR package for Arch) it should be `~/.config/PulseEffects`
+Just copy the `.preset` files into the `EasyEffects`/`PulseEffects` directory you can find in the local `config` directory. Obviously the location of that directory depends on how you installed the package. If you installed it through Flatpak, you can find it in `~/.var/app/com.github.wwmm.pulseeffects/config/PulseEffects`, or if you used the PPA for Ubuntu (or the AUR package for Arch) it should be `~/.config/EasyEffects`
