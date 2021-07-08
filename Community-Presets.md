@@ -1,4 +1,4 @@
-If you are a casual user simply searching for some bass boost, or you don't want to dive in the thousand of thousand options that EasyEffects (previously know as PulseEffects) offers, you'll be happy knowing that some users has created some presets, and maybe you could find the one you are searching for.
+If you are a casual user simply searching for some bass boost, or you don't want to dive in the thousand of thousand options that EasyEffects (previously known as PulseEffects) offers, you'll be happy knowing that some users has created some presets, and maybe you could find the one you are searching for.
 
 Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
