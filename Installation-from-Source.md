@@ -8,9 +8,11 @@ All commands on this page, unless otherwise specified, are expected to be run as
 
 Arch Linux includes a [package and PKGBUILD](https://www.archlinux.org/packages/community/x86_64/pulseeffects/) in Community Repository.
 
-Run `sudo pacman -Sy pulseeffects` to install binary package.
+Run `sudo pacman -Sy easyeffects` to install binary package.
 
 ### Debian / Ubuntu
+
+The instructions for Debian based distributions are outdated. Help is needed to update it
 
 #### Debian >= 10 / Ubuntu >= 18.04
 
@@ -99,14 +101,16 @@ sudo dnf builddep pulseeffects
 
 ### Flatpak
 
+At the time this wiki was updated a flatpak package for EasyEffects was still being created.
+
 It is possible to build your own Flatpak package, using `flatpak-builder` and a file, called a manifest.
 
 Ensure this is installed and available on your system. If it is not installed, you can find detailed installation instructions at https://flatpak.org/setup/.
 
-You can find the [PulseEffects manifest](https://github.com/flathub/com.github.wwmm.pulseeffects), patches and other Flatpak specific files on Flathub. To get them run:
+You can find the [EasyEffects manifest](https://github.com/flathub/com.github.wwmm.easyeffects), patches and other Flatpak specific files on Flathub. To get them run:
 
 ```
-git clone https://github.com/flathub/com.github.wwmm.pulseeffects.git
+git clone https://github.com/flathub/com.github.wwmm.easyeffects.git
 ```
 
 Then
