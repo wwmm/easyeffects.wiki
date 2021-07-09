@@ -13,9 +13,11 @@ To install [easyeffects](https://www.archlinux.org/packages/community/x86_64/eas
 sudo pacman -S easyeffects
 ```
 
-## Debian / Ubuntu
+# Outdated packages
 
-`At the time this wiki was updated a package for EasyEffects was not available yet`
+The following packages are for PulseEffects and not EasyEffects. Once packages for EasyEffects start to be created this wiki will be updated replacing pulseeffects packages by the ones for easyeffects. 
+
+## Debian / Ubuntu
 
 ### Ubuntu 19.10 and Newer, Debian 11 and Newer
 
