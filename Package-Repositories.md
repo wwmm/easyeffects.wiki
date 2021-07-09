@@ -2,18 +2,20 @@
 
 This page contains information about community and distribution maintained packages and repositories. Here you will find more detailed instructions on how to install a distribution package.
 
-Please note that anyone can create a repository and add the necessary information to this wiki page. The PulseEffects developer(s) cannot guarantee the security of these repositories, or that they are still maintained.
+Please note that anyone can create a repository and add the necessary information to this wiki page. The EasyEffects developer(s) cannot guarantee the security of these repositories, or that they are still maintained.
 
 If you are having any issues that you suspect are specific to your installation method, please contact the respective package maintainer, as listed on this page.
 
 ## Arch Linux
 
-To install [pulseeffects](https://www.archlinux.org/packages/community/x86_64/pulseeffects/) on Arch, run:
+To install [easyeffects](https://www.archlinux.org/packages/community/x86_64/easyeffects/) on Arch, run:
 ```
-sudo pacman -S pulseeffects
+sudo pacman -S easyeffects
 ```
 
 ## Debian / Ubuntu
+
+`At the time this wiki was updated a package for EasyEffects was not available yet`
 
 ### Ubuntu 19.10 and Newer, Debian 11 and Newer
 
