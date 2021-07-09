@@ -12,7 +12,7 @@ Run `sudo pacman -Sy easyeffects` to install binary package.
 
 ### Debian / Ubuntu
 
-The instructions for Debian based distributions are outdated. Help is needed to update it
+`The instructions for Debian based distributions are outdated. Help is needed to update it`
 
 #### Debian >= 10 / Ubuntu >= 18.04
 
