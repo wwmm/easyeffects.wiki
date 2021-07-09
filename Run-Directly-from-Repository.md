@@ -32,5 +32,5 @@ ninja
 
 You can now run EasyEffects directly from the build directory:
 ```
-GST_PLUGIN_PATH_1_0=_build/src/ GSETTINGS_SCHEMA_DIR=data/schemas ./_build/src/easyeffects
+GSETTINGS_SCHEMA_DIR=data/schemas ./_build/src/easyeffects
 ```
