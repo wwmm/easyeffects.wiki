@@ -49,3 +49,9 @@
 **Question 9** - Input processing does not apply to Firefox - how to enable it?
 
 **Answer:** See [this](https://github.com/wwmm/easyeffects/issues/957#issuecomment-830640221) comment. When Firefox asks which input device to use, choose "PulseEffects Source". Don't check "Remember this device", otherwise, the next time something uses your microphone, it'll use the default non-processed input, rather than EasyEffects Source.
+
+---
+
+**Question 10** - No sound or low sound in EasyEffects after loading a PulseEffects preset?
+
+**Answer:** PulseEffects presets are not compatible with EasyEffects. IF you tried that without converting the preset to new format as explained at https://github.com/wwmm/easyeffects/wiki/Community-Presets reset EasyEffects so that the bad configuration can be undone.
