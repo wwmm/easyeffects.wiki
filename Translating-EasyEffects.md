@@ -67,7 +67,7 @@ When developers update EasyEffects there may be new strings or old ones might ha
 The simplest way to update is to once again open Poedit, then edit your existing translation file. Go to Catalog > Update from POT-file... and select the original template file. Fill in everything like before and do a new pull request.
 
 ### Manually
-When adding new English labels to the interface the translation template has to be regenerated:
+When adding new English labels to the interface the translation template has to be regenerated through **meson** and **ninja** (if meson is failing on Arch Linux, try **arch-meson**):
 ```
 meson _build
 cd _build
