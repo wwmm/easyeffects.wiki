@@ -68,7 +68,7 @@ Explanation of the options:
 - The `-i` flag will exclude the `.git` directory from the generated source tarball.
 
 ```
-debuild -i -us -uc
+debuild -i.* -us -uc
 ```
 
 *See the full `debuild` and `dpkg-buildpackage` manpage for more options.*
