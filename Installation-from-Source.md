@@ -33,6 +33,12 @@ git checkout v4.7.2
 *Substitute `v4.7.2` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
 
 *Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.*
+*Sidenote, v6.0.0 and up requires you to set changelog entries as `easyeffects` or else you will get a source package conflict error. Example:*
+```
+easyeffects (6.0.0) unstable; urgency=low
+    * Changelog details
+...
+```
 
 If you've made any changes, including `debian/changelog`, run `git add` to stage them in git, otherwise build deb will fail. You may run`git reset` after building the deb to unstage those changes in git.
 
@@ -70,7 +76,7 @@ Explanation of the options:
 ```
 debuild -i.* -us -uc
 ```
-*If `debuild` returns `dpkg-shlibdeps: error: no dependency information found for XXX` and you've built these dependencies from source, add this to the `debian/rules` file*
+*If `debuild` returns `dpkg-shlibdeps: error: no dependency information found for XXX` and you've built these dependencies from source, add this to the [debian/rules](https://github.com/wwmm/pulseeffects/blob/master/debian/rules) file*
 ```
 override_dh_shlibdeps:
     dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info
