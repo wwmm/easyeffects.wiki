@@ -70,6 +70,11 @@ Explanation of the options:
 ```
 debuild -i.* -us -uc
 ```
+*If `debuild` returns `dpkg-shlibdeps: error: no dependency information found for XXX` and you've built these dependencies from source, add this to the `debian/rules` file*
+```
+override_dh_shlibdeps:
+    dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info
+```
 
 *See the full `debuild` and `dpkg-buildpackage` manpage for more options.*
 
