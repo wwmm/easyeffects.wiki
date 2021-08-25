@@ -112,9 +112,7 @@ sudo dnf builddep pulseeffects
 
 ### Flatpak
 
-At the time this wiki was updated a flatpak package for EasyEffects was still being created.
-
-It is possible to build your own Flatpak package, using `flatpak-builder` and a file, called a manifest.
+It is possible to build your own Flatpak package, using `flatpak-builder` and a file, called a manifest. We will be building the same package that is [built and published on Flathub](https://flathub.org/apps/details/com.github.wwmm.easyeffects).
 
 Ensure this is installed and available on your system. If it is not installed, you can find detailed installation instructions at https://flatpak.org/setup/.
 
@@ -132,7 +130,9 @@ cd com.github.wwmm.pulseeffects
 
 and now you can run ```flatpak-builder``` from this directory.
 
-The official [Flatpak documentation](http://docs.flatpak.org/en/latest/introduction.html) best describes the build process. It is recommended that you read this in order to understand the build process. The [Flatpak Builder](http://docs.flatpak.org/en/latest/flatpak-builder.html) section is the most important one. It covers the use of `flatpak-builder` and how to use it with a manifest.
+The official [Flatpak documentation](http://docs.flatpak.org/en/latest/introduction.html) best describes the build process. It is recommended that you read this in order to understand the build process. The [Flatpak Builder](http://docs.flatpak.org/en/latest/flatpak-builder.html) section is the most important one. It covers the use of `flatpak-builder` and how to use it with a manifest. 
+
+Consult the [Flathub repository, README, and issue tracker](https://github.com/flathub/com.github.wwmm.easyeffects.git) if you have any questions or issues.
 
 ## Download
 
