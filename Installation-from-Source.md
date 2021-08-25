@@ -130,9 +130,18 @@ cd com.github.wwmm.pulseeffects
 
 and now you can run ```flatpak-builder``` from this directory.
 
+Important: To use Linux Studio Plugins and Zam Plugins, you will have to install `org.freedesktop.LinuxAudio.Plugins.LSP` and `org.freedesktop.LinuxAudio.Plugins.ZamPlugins` separately. They are available with Flathub, and are automatically installed when installing the stable Flathub package.
+
+```
+flatpak install org.freedesktop.LinuxAudio.Plugins.LSP org.freedesktop.LinuxAudio.Plugins.ZamPlugins
+```
+
+These used to be bundled in EasyEffects Flatpak (and therefore built with `flatpak-builder`), but [they were removed](https://github.com/flathub/com.github.wwmm.easyeffects/commit/1f5cb2be270b46294e828251b1fff1d5f05fd601) for simplicity and to avoid duplicating builds in Flathub.
+
 The official [Flatpak documentation](http://docs.flatpak.org/en/latest/introduction.html) best describes the build process. It is recommended that you read this in order to understand the build process. The [Flatpak Builder](http://docs.flatpak.org/en/latest/flatpak-builder.html) section is the most important one. It covers the use of `flatpak-builder` and how to use it with a manifest. 
 
 Consult the [Flathub repository, README, and issue tracker](https://github.com/flathub/com.github.wwmm.easyeffects.git) if you have any questions or issues.
+
 
 ## Download
 
