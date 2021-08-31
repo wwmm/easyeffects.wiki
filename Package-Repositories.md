@@ -65,10 +65,10 @@ Provided by [Flathub](https://flathub.org/) and maintained by [AsavarTzeth](http
 
 ```
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-flatpak install flathub com.github.wwmm.pulseeffects
+flatpak install flathub com.github.wwmm.easyeffects
 ```
 
-The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.pulseeffects>
+The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.easyeffects>
 
 ## Mageia
 
