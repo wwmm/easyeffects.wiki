@@ -13,6 +13,13 @@ To install [easyeffects](https://www.archlinux.org/packages/community/x86_64/eas
 sudo pacman -S easyeffects
 ```
 
+## Fedora
+For Fedora EasyEffects has been made available through Copr, to install run:
+```
+sudo dnf copr enable -y godsic/EasyEffects 
+sudo dnf install -y easyeffects
+```
+
 # Outdated packages
 
 The following packages are for PulseEffects and not EasyEffects. Once packages for EasyEffects start to be created this wiki will be updated replacing pulseeffects packages by the ones for easyeffects. 
