@@ -4,6 +4,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
 - https://github.com/JackHack96/PulseEffects-Presets
 - https://github.com/EvoXCX/EasyEffect-Preset
+- https://github.com/Rabcor/Heavy-Bass-EE
 
 The following are the presets for Legacy PulseEffects (for output - speakers):
 - https://github.com/rkdhanda/PulseEffects-Preset
