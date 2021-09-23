@@ -119,13 +119,13 @@ Ensure Flatpak is installed and available on your system. If it is not installed
 You can find the [EasyEffects manifest](https://github.com/flathub/com.github.wwmm.easyeffects), patches and other Flatpak specific files on Flathub. To get them run:
 
 ```
-git clone https://github.com/flathub/com.github.wwmm.easyeffects.git
+git clone https://github.com/flathub/com.github.wwmm.easyeffects.git --recurse-submodules
 ```
 
 Then
 
 ```
-cd com.github.wwmm.pulseeffects
+cd com.github.wwmm.easyeffects
 ```
 
 and now you can run ```flatpak-builder``` from this directory.
@@ -142,6 +142,10 @@ The official [Flatpak documentation](http://docs.flatpak.org/en/latest/introduct
 
 Consult the [Flathub repository, README, and issue tracker](https://github.com/flathub/com.github.wwmm.easyeffects.git) if you have any questions or issues.
 
+You can remove the Flatpak build and its configurations with:
+```
+flatpak remove com.github.wwmm.easyeffects --delete-data
+```
 
 ## Download
 
