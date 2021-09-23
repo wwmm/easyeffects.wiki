@@ -20,10 +20,6 @@ The following are the presets for Legacy PulseEffects (for output - speakers):
 The following are the presets for Legacy PulseEffects (for input - microphone):
 - https://gist.github.com/Mlocik97/03c87007af2a4af4ffc2f464e1e2b640 (laptops integrated mic)
 
-Below is a list of repositories containing **very old** presets (PulseEffects version <=3)
-- https://github.com/swag4swag/PulseEffects-Presets
-- https://github.com/gconcon/PulseEffects-presets
-
 # Installation
 You can use the `Import Preset` button that is beside the `Add` preset button. But you can also do the process manually. Just copy the `.preset` files into the `EasyEffects`/`PulseEffects` directory you can find in the local `config` directory. Obviously the location of that directory depends on how you installed the package. If you installed it through Flatpak, you can find it in `~/.var/app/com.github.wwmm.pulseeffects/config/PulseEffects`, or if you used the PPA for Ubuntu (or the AUR package for Arch) it should be `~/.config/EasyEffects`
 
