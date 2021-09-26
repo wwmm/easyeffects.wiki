@@ -5,6 +5,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/JackHack96/PulseEffects-Presets
 - https://github.com/EvoXCX/EasyEffect-Preset
 - https://github.com/Rabcor/Heavy-Bass-EE
+- https://github.com/servimo/AAAAAAAaaaaa (for earbuds)
 
 The following are the presets for Legacy PulseEffects (for output - speakers):
 - https://github.com/rkdhanda/PulseEffects-Preset
