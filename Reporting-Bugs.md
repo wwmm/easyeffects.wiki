@@ -63,7 +63,7 @@ The file ` /tmp/pe372.coredump` will be your coredump.
 The file will be around 350 MB, but if you run `xz -9 --threads=0 /tmp/pe372.coredump`, you will get the file `/tmp/pe372.coredump.xz` around 3.5 MB.
 
 ### With Flatpak
-On Debian 11/Ubuntu 21.04 or later:  
+On Debian 11/Ubuntu 21.04 or later (not necessary on Fedora): 
 ```
 sudo apt install libflatpak-dev -y
 ```
