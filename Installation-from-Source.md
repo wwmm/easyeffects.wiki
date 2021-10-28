@@ -152,8 +152,8 @@ flatpak remove com.github.wwmm.easyeffects --delete-data
 Clone the git repository.
 
 ```
-git clone https://github.com/wwmm/pulseeffects.git
-cd pulseeffects
+git clone https://github.com/wwmm/easyeffects.git
+cd easyeffects
 ```
 
 **Optional:** Select a release
@@ -190,8 +190,8 @@ env DESTDIR="$pkgdir" ninja -C _build install
 
 If your distribution of choice provides a package you will have to remember to
 remove all the files you just added or it could cause conflicts with the package
-manager. To avoid this headache you can [run PulseEffects without
-installing it on the system](https://github.com/wwmm/pulseeffects/wiki/Run-Directly-from-Repository#run-without-installing) or build in the *temp* folder:
+manager. To avoid this headache you can [run EasyEffects without
+installing it on the system](https://github.com/wwmm/easyeffects/wiki/Run-Directly-from-Repository#run-without-installing) or build in the *temp* folder:
 
 ```
 meson _build --prefix=/tmp/pe
