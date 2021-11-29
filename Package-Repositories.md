@@ -14,7 +14,12 @@ sudo pacman -S easyeffects
 ```
 
 ## Fedora
-For Fedora EasyEffects has been made available through Copr, to install run:
+EasyEffects is part of the distribution in Fedora 35+, install it with:
+```sh
+sudo dnf install -y easyeffects
+```
+
+For earlier Fedora releases EasyEffects has been made available through Copr, to install run:
 ```
 sudo dnf copr enable -y godsic/EasyEffects 
 sudo dnf install -y easyeffects
