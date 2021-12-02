@@ -7,6 +7,9 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/Rabcor/Heavy-Bass-EE
 - https://github.com/servimo/AAAAAAAaaaaa (for earbuds)
 
+Below is a list containing some presets (for input - microphone):
+- https://gist.github.com/MateusRodCosta/a10225eb132cdcb97d7c458526f93085 (Improved microphone preset, based on [this Fedora Magazine article](https://fedoramagazine.org/tune-up-your-sound-with-pulseeffects-microphones/). Focused on Male voices, with Noise Reduction enabled. Can most likely be modified to work with non-male voices.)
+
 The following are the presets for Legacy PulseEffects (for output - speakers):
 - https://github.com/rkdhanda/PulseEffects-Preset
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
