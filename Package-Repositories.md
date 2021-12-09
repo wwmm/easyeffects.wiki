@@ -82,6 +82,18 @@ flatpak install flathub com.github.wwmm.easyeffects
 
 The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.easyeffects>
 
+## Nightly Flatpak
+
+A Nightly Flatpak repository is available and stored in the `flathub-beta` branch. It is intended for testing and debugging, and tracks master or the most developed branch, so it might be unreliable and have bugs. Install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories/_edit#flatpak), if you want the normal stable Flatpak experience.
+
+```
+flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
+flatpak install org.freedesktop.LinuxAudio.Plugins.LSP//20.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//20.08
+flatpak install com.github.wwmm.easyeffects//beta
+```
+
+It automatically updates every ~24 hours in the [beta branch of the Flathub repository](https://github.com/flathub/com.github.wwmm.easyeffects/). Please contact [vchernin](https://github.com/vchernin) if something is wrong, e.g. the build is failing and there is no info about it in the repo after a few days.
+
 ## Mageia
 
 PulseEffects will be available in the Mageia repositories from Mageia 7 onwards and may be installed directly from the Mageia Control Center.
