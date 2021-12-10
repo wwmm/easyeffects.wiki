@@ -90,6 +90,7 @@ A Nightly Flatpak repository is available and stored in the `flathub-beta` branc
 flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
 flatpak install org.freedesktop.LinuxAudio.Plugins.LSP//20.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//20.08
 flatpak install com.github.wwmm.easyeffects//beta
+flatpak run com.github.wwmm.easyeffects//beta
 ```
 
 It automatically updates every ~24 hours in the [beta branch of the Flathub repository](https://github.com/flathub/com.github.wwmm.easyeffects/). Please contact [vchernin](https://github.com/vchernin) if something is wrong, e.g. the build is failing and there is no info about it in the repo after a few days.
