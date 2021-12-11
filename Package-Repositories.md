@@ -93,7 +93,7 @@ flatpak install com.github.wwmm.easyeffects//beta
 flatpak run com.github.wwmm.easyeffects//beta
 ```
 
-It automatically updates every ~24 hours in the [beta branch of the Flathub repository](https://github.com/flathub/com.github.wwmm.easyeffects/). Please contact [vchernin](https://github.com/vchernin) if something is wrong, e.g. the build is failing and there is no info about it in the repo after a few days.
+It automatically updates every ~24 hours in the [beta branch of the Flathub repository](https://github.com/flathub/com.github.wwmm.easyeffects/tree/beta). Please contact [vchernin](https://github.com/vchernin) if something is wrong, e.g. the build is failing and there is no info about it in the repo after a few days.
 
 ## Mageia
 
