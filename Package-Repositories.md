@@ -25,6 +25,31 @@ sudo dnf copr enable -y godsic/EasyEffects
 sudo dnf install -y easyeffects
 ```
 
+
+## Flatpak
+
+Provided by [Flathub](https://flathub.org/) and maintained by [vchernin](https://github.com/vchernin).
+
+```
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak install flathub com.github.wwmm.easyeffects
+```
+
+The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.easyeffects>
+
+## Nightly Flatpak
+
+A Nightly Flatpak repository is available and stored in the `flathub-beta` branch. It is intended for testing and debugging and tracks master, so it might be unreliable and have bugs. If you want the stable Flatpak experience, install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#flatpak).
+
+```
+flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
+flatpak install org.freedesktop.LinuxAudio.Plugins.LSP//20.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//20.08
+flatpak install com.github.wwmm.easyeffects//beta
+flatpak run com.github.wwmm.easyeffects//beta
+```
+
+It automatically updates every ~24 hours in the [beta branch of the Flathub repository](https://github.com/flathub/com.github.wwmm.easyeffects/tree/beta). Please contact [vchernin](https://github.com/vchernin) if something is wrong, e.g. the build is failing and there is no info about it in the repo after a few days.
+
 # Outdated packages
 
 The following packages are for PulseEffects and not EasyEffects. Once packages for EasyEffects start to be created this wiki will be updated replacing pulseeffects packages by the ones for easyeffects. 
@@ -77,23 +102,10 @@ Provided by [Flathub](https://flathub.org/) and maintained by [AsavarTzeth](http
 
 ```
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-flatpak install flathub com.github.wwmm.easyeffects
+flatpak install flathub com.github.wwmm.pulseeffects
 ```
 
-The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.easyeffects>
-
-## Nightly Flatpak
-
-A Nightly Flatpak repository is available and stored in the `flathub-beta` branch. It is intended for testing and debugging, and tracks master or the most developed branch, so it might be unreliable and have bugs. If you want the stable Flatpak experience, install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#flatpak).
-
-```
-flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
-flatpak install org.freedesktop.LinuxAudio.Plugins.LSP//20.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//20.08
-flatpak install com.github.wwmm.easyeffects//beta
-flatpak run com.github.wwmm.easyeffects//beta
-```
-
-It automatically updates every ~24 hours in the [beta branch of the Flathub repository](https://github.com/flathub/com.github.wwmm.easyeffects/tree/beta). Please contact [vchernin](https://github.com/vchernin) if something is wrong, e.g. the build is failing and there is no info about it in the repo after a few days.
+The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.pulseeffects>
 
 ## Mageia
 
