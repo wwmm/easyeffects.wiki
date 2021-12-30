@@ -147,6 +147,11 @@ You can remove the Flatpak build and its configurations with:
 flatpak remove com.github.wwmm.easyeffects --delete-data
 ```
 
+### GNOME Builder
+A Flatpak manifest is contained in this repository, so you can clone the repository to easily test builds with GNOME Builder's "build" and "run" buttons.
+
+Note Linux Studio Plugins and Zam Plugins, as well as the background portal (autostart and shutdown on window close switches) do not currently work with GNOME Builder Flatpak test builds.
+
 ## Download
 
 Clone the git repository.
