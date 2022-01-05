@@ -10,104 +10,11 @@ Arch Linux includes a [package and PKGBUILD](https://archlinux.org/packages/comm
 
 Run `sudo pacman -S easyeffects` to install binary package.
 
-### Debian / Ubuntu
-
-`The instructions for Debian based distributions are outdated. Help is needed to update it`
-
-#### Debian >= 10 / Ubuntu >= 18.04
-
-##### Building and Installing a Debian Package
-
-###### 1. Clone the Repo
-
-Clone the git repository and checkout the latest supported release. Unless you are testing the `master` branch of PulseEffects, you also want to checkout the [latest supported release](https://github.com/wwmm/pulseeffects/releases).
-
-If you don't already have `git` installed, simply install it with `sudo apt install git`.
-
-```
-git clone https://github.com/wwmm/pulseeffects.git
-cd pulseeffects
-git checkout v4.7.2
-```
-
-*Substitute `v4.7.2` with the [latest release](https://github.com/wwmm/pulseeffects/releases).*
-
-*Before building the package, check the version in [debian/changelog](https://github.com/wwmm/pulseeffects/blob/master/debian/changelog) and add a new changelog entry with the new version it if necessary.*
-*Sidenote, v6.0.0 and up requires you to set changelog entries as `easyeffects` or else you will get a source package conflict error. Example:*
-```
-easyeffects (6.0.0) unstable; urgency=low
-    * Changelog details
-...
-```
-
-If you've made any changes, including `debian/changelog`, run `git add` to stage them in git, otherwise build deb will fail. You may run`git reset` after building the deb to unstage those changes in git.
-
-Note that newest versions may not be buildable because debian specs are updated a bit later than other code.
-
-###### 2. Install Build Dependencies
-
-Install some Debian tools, needed for building the package.
-
-```
-sudo apt install devscripts equivs
-```
-
-Boost >= 1.72 is needed to build PulseEffects >= 4.7.2. If you are building on Ubuntu < 20.10, you will not find boost 1.72 in official repositories. You may add an [additional repository](https://launchpad.net/~mikhailnov/+archive/ubuntu/pulseeffects) where all build dependencies are available:
-
-```
-sudo add-apt-repository ppa:mikhailnov/pulseeffects
-```
-
-Now let's build and install a dummy package `pulseeffects-build-deps`, which will depend on all packages required to build the package.
-
-```
-sudo mk-build-deps --install debian/control
-```
-
-###### 3. Build the Package
-
-To build your own package, simply run `debuild` from inside the source tree. `dpkg-buildpackage` options may be given on the command line.
-
-Explanation of the options:
-
-- The `-us -uc` flags builds the package without signing it. Since the package maintainer's private key is unavailable the package cannot be signed. Signing is unnecessary, unless a user plans to redistribute their package in their own repository.
-- The `-i` flag will exclude the `.git` directory from the generated source tarball.
-
-```
-debuild -i.* -us -uc
-```
-*If `debuild` returns `dpkg-shlibdeps: error: no dependency information found for XXX` and you've built these dependencies from source, add this to the [debian/rules](https://github.com/wwmm/pulseeffects/blob/master/debian/rules) file*
-```
-override_dh_shlibdeps:
-    dh_shlibdeps --dpkg-shlibdeps-params=--ignore-missing-info
-```
-
-*See the full `debuild` and `dpkg-buildpackage` manpage for more options.*
-
-###### 4. Remove Build Dependencies (Optional)
-
-At this point, you may remove the build dependencies if you wish to save some space. Although if you plan to build every release from source you might as well keep it.
-
-```
-sudo apt autoremove --purge pulseeffects-build-deps
-```
-
-###### 5. Install the Package
-
-Build makes 3 deb packages located one directory bellow. Install all of them:
-
-```
-sudo apt install ../*pulseeffects*.deb
-```
-
-#### Debian <= 9 / Ubuntu <= 17.10
-
-Old Debians and Ubuntus have old libraries, and PulseEffects cannot be compiled. Try using Flatpak or upgrading your distribution.
 
 ### Fedora
 
 ```
-sudo dnf builddep pulseeffects
+sudo dnf builddep easyeffects
 ```
 
 ### Flatpak
@@ -163,10 +70,10 @@ cd easyeffects
 
 **Optional:** Select a release
 
-Substitute `v3.0.0` with the [latest release](https://github.com/wwmm/pulseeffects/releases).
+Substitute `v6.2.0` with the [latest release](https://github.com/wwmm/easyeffects/tags).
 
 ```
-git checkout v3.0.0
+git checkout v6.2.0
 ```
 
 ## Build & Install
