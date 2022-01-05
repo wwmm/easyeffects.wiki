@@ -11,7 +11,7 @@ cd easyeffects
 
 **Optional:** Select a release
 
-Substitute `v6.0.0` with the [latest release](https://github.com/wwmm/easyeffects/releases).
+Substitute `v6.0.0` with the [latest release](https://github.com/wwmm/easyeffects/tags).
 
 ```
 git checkout v6.0.0
