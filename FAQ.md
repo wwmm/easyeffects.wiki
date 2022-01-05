@@ -16,16 +16,16 @@ If your desktop does not yet have support, you can temporarily use the dark mode
 
 Go to Go to System Settings and set light or dark theme which EasyEffects will follow. todo this should work, but documentation is needed. Do non breeze themes work?
 
-xdg-desktop-portal >= 1.12.0
-xdg-desktop-portal-kde > 5.24
-xdg-desktop-portal-gtk >= 1.12.0 (only Flatpak EasyEffects needs this for correct font rendering)
+xdg-desktop-portal >= 1.12.0  
+xdg-desktop-portal-kde > 5.24  
+xdg-desktop-portal-gtk >= 1.12.0 (only Flatpak EasyEffects needs this for correct font rendering)  
 
 ##### On GNOME 42 or later:
 
 You can set light or dark within GNOME Settings which EasyEffects will follow. 
 
-xdg-desktop-portal >= 1.12.0
-xdg-desktop-portal-gnome >= 42
+xdg-desktop-portal >= 1.12.0  
+xdg-desktop-portal-gnome >= 42  
 
 ##### On elementary OS 6.1 or later:
 
