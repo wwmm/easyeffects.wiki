@@ -14,7 +14,7 @@ If your desktop does not yet have support, you can temporarily use the dark mode
 
 ##### On KDE Plasma 5.24 or later:
 
-Go to Go to System Settings and set light or dark theme which EasyEffects will follow. todo this should work, but documentation is needed. Do non breeze themes work?
+Go to System Settings and set light or dark theme which EasyEffects will follow. todo this should work, but documentation is needed. Do non breeze themes work?
 
 xdg-desktop-portal >= 1.12.0  
 xdg-desktop-portal-kde => 5.24  
