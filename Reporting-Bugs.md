@@ -68,7 +68,7 @@ On Debian 11/Ubuntu 21.04 or later (not necessary on Fedora):
 sudo apt install libflatpak-dev -y
 ```
 
-Install necesssary debuginfo:  
+Install necesssary debug packages:  
 ```
 flatpak update -y
 flatpak install com.github.wwmm.easyeffects.Debug//stable -y
