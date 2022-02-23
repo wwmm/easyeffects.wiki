@@ -12,8 +12,6 @@ As of version 6.2.0 EasyEffects uses the Color Scheme portal to automatically fo
 
 If your desktop does not yet have support, you can temporarily use the dark mode toggle in EasyEffects Preferences. There may be a 3 option switch in the future (follow system preference, force light, and force dark).
 
-Note: while these options _should_ work, they have not been properly tested (since some requirements are still unreleased as of writing).
-
 ##### On KDE Plasma 5.24 or later:
 
 Go to System Settings and set light or dark theme which EasyEffects will follow.
