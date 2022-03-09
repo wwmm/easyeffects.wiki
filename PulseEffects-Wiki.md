@@ -158,7 +158,7 @@ The following are the presets for Legacy PulseEffects (for output - speakers):
 - https://github.com/eedeidk/PulseAudio-IRSs
 - https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (music preset, tested on Z333)
 - https://github.com/Weeb-Linux/BambooSound
-- https://github.com/qbarbosa/PulseEffects-Presets (music preset in gaming headset)
+- https://github.com/qbarbosa/PulseEffects-Presets (music preset in gaming headset HyperX Cloud II)
 - https://github.com/nick87720z/pulseeffect-dev-preset (device correction presets)
 - https://github.com/herobrine30396/Pulseeffects-music-EQ (Crisp sound and bass-boosted)
 - https://github.com/Rabcor/Heavy-Bass-EE/tree/pulseeffects
