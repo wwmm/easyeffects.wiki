@@ -8,7 +8,6 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/EvoXCX/EasyEffect-Preset
 - https://github.com/Rabcor/Heavy-Bass-EE
 - https://github.com/servimo/AAAAAAAaaaaa (for earbuds)
-- https://github.com/qbarbosa/PulseEffects-Presets (music preset for gaming headset)
 - https://gist.github.com/sebastian-de/648555c1233fdc6688c0a224fc2fca7e (for Lenovo Thinkpad P14s Gen 2 AMD built-in speakers)
 
 Below is a list containing some presets (for input - microphone):
