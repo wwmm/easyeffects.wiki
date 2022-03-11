@@ -60,3 +60,13 @@ If your desktop does not yet have support, you can temporarily use the dark mode
 **Question 7** - No sound or low sound in EasyEffects after loading a PulseEffects preset?
 
 **Answer:** PulseEffects presets are not compatible with EasyEffects. IF you tried that without converting the preset to new format as explained at in [Community Presets](https://github.com/wwmm/easyeffects/wiki/Community-Presets#converting-pulseeffects-presets-to-easyeffects-presets) reset EasyEffects so that the bad configuration can be undone.
+
+---
+
+**Question 8** - Why do the start at login and shutdown on window close switches not work?
+
+**Answer:** The Flatpak package uses the background portal to ask the system for background/autostart access. Unfortunately, not all distros ship working support for the background portal out of the box.
+
+In that case, you can manually add an autostart file [as described here](https://github.com/flathub/com.github.wwmm.easyeffects/issues/3#issuecomment-908632842).
+
+In case you accidentally denied background access to EasyEffects, run `flatpak permission-reset com.github.wwmm.easyeffects` to let EasyEffects ask again for the background portal.
