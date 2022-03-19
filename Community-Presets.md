@@ -5,7 +5,7 @@ Note: there are some PulseEffects-specific presets listed [here](https://github.
 Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
 - https://github.com/JackHack96/EasyEffects-Presets
-- https://github.com/EvoXCX/EasyEffect-Preset
+- https://github.com/EvoXCX/EasyEffect-Preset (OpenEQ Equalizer)
 - https://github.com/Rabcor/Heavy-Bass-EE
 - https://github.com/servimo/AAAAAAAaaaaa (for earbuds)
 - https://gist.github.com/sebastian-de/648555c1233fdc6688c0a224fc2fca7e (for Lenovo Thinkpad P14s Gen 2 AMD built-in speakers)
