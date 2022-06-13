@@ -1,6 +1,6 @@
 # PulseEffects Wiki
 
-This page contains older documentation specific to PulseEffects and/or not converted to EasyEffects documentation. PulseEffects <= 4.8.4 is for PulseAudio users and is in maintenance mode.
+This page contains older documentation specific to PulseEffects and/or not converted to EasyEffects documentation. PulseEffects <= 4.8.7 is for PulseAudio users and is in maintenance mode.
 
 If you use EasyEffects >= 6.0.0 you should not refer to this page, and instead look at the rest of the more actively maintained wiki.
 
