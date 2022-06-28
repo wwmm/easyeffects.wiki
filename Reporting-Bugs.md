@@ -72,8 +72,8 @@ Install necesssary debug packages:
 ```
 flatpak update -y
 flatpak install com.github.wwmm.easyeffects.Debug//stable -y
-flatpak install org.gnome.Sdk//41 -y
-flatpak install org.gnome.Sdk.Debug//41 -y
+flatpak install org.gnome.Sdk//42 -y
+flatpak install org.gnome.Sdk.Debug//42 -y
 ```
 
 Get the coredump:
