@@ -80,7 +80,7 @@ ninja easyeffects-update-po
 
 A similar procedure has to be done when updating the help:
 ```
-cd build_folder
+cd _build
 ninja help-easyeffects-pot
 ninja help-easyeffects-update-po
 ```
