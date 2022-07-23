@@ -39,16 +39,7 @@ The Flatpak manifest can be found here: <https://github.com/flathub/com.github.w
 
 ## Nightly Flatpak
 
-A Nightly Flatpak repository is available and stored in the `flathub-beta` branch. It is intended for testing and debugging and tracks master, so it might be unreliable and have bugs. If you want the stable Flatpak experience, install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#flatpak).
-
-```
-flatpak remote-add --if-not-exists flathub-beta https://flathub.org/beta-repo/flathub-beta.flatpakrepo
-flatpak install org.freedesktop.LinuxAudio.Plugins.LSP//20.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//20.08
-flatpak install com.github.wwmm.easyeffects//beta
-flatpak run com.github.wwmm.easyeffects//beta
-```
-
-It automatically updates every ~24 hours in the [beta branch of the Flathub repository](https://github.com/flathub/com.github.wwmm.easyeffects/tree/beta).
+Flatpak bundles are produced for every push to master, and every push to PRs. You can find these in the actions tab on Github. If you want the stable Flatpak experience, install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#flatpak).
 
 ## Gentoo
 
