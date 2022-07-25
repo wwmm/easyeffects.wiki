@@ -1,5 +1,7 @@
 # Run without Installing
 
+Note [GNOME Builder](https://github.com/wwmm/easyeffects/wiki/Installation-from-Source#gnome-builder) can be used to easily test builds without installing.
+
 ## Download
 
 Clone the git repository.
