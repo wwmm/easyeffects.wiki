@@ -17,47 +17,36 @@ Run `sudo pacman -S easyeffects` to install binary package.
 sudo dnf builddep easyeffects
 ```
 
-### Flatpak
+## GNOME Builder
 
-It is possible to build your own Flatpak package, using `flatpak-builder` and a file, called a manifest. We will be building the same package that is [built and published on Flathub](https://flathub.org/apps/details/com.github.wwmm.easyeffects).
+The canonical EasyEffects Flatpak manifest is contained in this repository, so you can clone the repository to easily test builds with GNOME Builder's "build" and "run" buttons.
 
-Ensure Flatpak is installed and available on your system. If it is not installed, you can find detailed installation instructions at https://flatpak.org/setup/.
+Note many Plugins, as well as the background portal (autostart and shutdown on window close switches) do not currently work with GNOME Builder Flatpak builds due to GNOME Builder limitations/use of Flatpak runtime extensions.
 
-You can find the [EasyEffects manifest](https://github.com/flathub/com.github.wwmm.easyeffects), patches and other Flatpak specific files on Flathub. To get them run:
+## Flatpak
 
-```
-git clone https://github.com/flathub/com.github.wwmm.easyeffects.git --recurse-submodules
-```
+If you need to properly install a Flatpak for testing you can build it without GNOME Builder, instead using `flatpak-builder` directly.
 
-Then
-
-```
-cd com.github.wwmm.easyeffects
-```
+Ensure `flatpak` and `flatpak-builder` are installed and available on your system. If it is not installed, you can find detailed installation instructions at https://flatpak.org/setup/.
 
 and now you can run ```flatpak-builder``` from this directory.
 
-Important: To use Linux Studio Plugins and Zam Plugins, you will have to install `org.freedesktop.LinuxAudio.Plugins.LSP` and `org.freedesktop.LinuxAudio.Plugins.ZamPlugins` separately. They are available with Flathub, and are automatically installed when installing the stable Flathub package.
-
 ```
-flatpak install org.freedesktop.LinuxAudio.Plugins.LSP org.freedesktop.LinuxAudio.Plugins.ZamPlugins
+flatpak-builder build-dir --user --install util/flatpak/com.github.wwmm.easyeffects.json --force-clean --ccache
 ```
 
-These used to be bundled in EasyEffects Flatpak (and therefore built with `flatpak-builder`), but [they were removed](https://github.com/flathub/com.github.wwmm.easyeffects/commit/1f5cb2be270b46294e828251b1fff1d5f05fd601) for simplicity and to avoid duplicating builds in Flathub.
+Important: To use Linux Studio Plugins, Zam Plugins, and MDA Plugins you will have to install the Flatpak plugin packages separately. They are available with Flathub, and are automatically installed when installing the stable Flathub package.
 
-The official [Flatpak documentation](http://docs.flatpak.org/en/latest/introduction.html) best describes the build process. It is recommended that you read this in order to understand the build process. The [Flatpak Builder](http://docs.flatpak.org/en/latest/flatpak-builder.html) section is the most important one. It covers the use of `flatpak-builder` and how to use it with a manifest. 
-
-Consult the [Flathub repository, README, and issue tracker](https://github.com/flathub/com.github.wwmm.easyeffects.git) if you have any questions or issues.
+```
+flatpak install org.freedesktop.LinuxAudio.Plugins.LSP//21.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//21.08 org.freedesktop.LinuxAudio.Plugins.MDA//21.08
+```
 
 You can remove the Flatpak build and its configurations with:
 ```
 flatpak remove com.github.wwmm.easyeffects --delete-data
 ```
 
-### GNOME Builder
-A Flatpak manifest is contained in this repository, so you can clone the repository to easily test builds with GNOME Builder's "build" and "run" buttons.
-
-Note Linux Studio Plugins and Zam Plugins, as well as the background portal (autostart and shutdown on window close switches) do not currently work with GNOME Builder Flatpak test builds.
+Note the canonical copy of the Flatpak manifest is kept at https://github.com/wwmm/easyeffects. The downstream repo https://github.com/flathub/com.github.wwmm.easyeffects contains a slighly modified copy of part of the manifest (needed due to Flathub requiring the manifest in the root directory).
 
 ## Download
 
