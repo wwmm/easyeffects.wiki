@@ -29,16 +29,15 @@ If you need to properly install a Flatpak for testing you can build it without G
 
 Ensure `flatpak` and `flatpak-builder` are installed and available on your system. If it is not installed, you can find detailed installation instructions at https://flatpak.org/setup/.
 
-and now you can run ```flatpak-builder``` from this directory.
-
+Within this repo:
 ```
 flatpak-builder build-dir --user --install util/flatpak/com.github.wwmm.easyeffects.json --force-clean --ccache
 ```
 
-Important: To use Linux Studio Plugins, Zam Plugins, and MDA Plugins you will have to install the Flatpak plugin packages separately. They are available with Flathub, and are automatically installed when installing the stable Flathub package.
+Important: To use Linux Studio Plugins, Zam Plugins, and MDA Plugins you will have to install the Flatpak plugin packages separately. They are available from Flathub, and are automatically installed when installing the stable Flathub package.
 
 ```
-flatpak install org.freedesktop.LinuxAudio.Plugins.LSP//21.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//21.08 org.freedesktop.LinuxAudio.Plugins.MDA//21.08
+flatpak install flathub org.freedesktop.LinuxAudio.Plugins.LSP//21.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//21.08 org.freedesktop.LinuxAudio.Plugins.MDA//21.08
 ```
 
 You can remove the Flatpak build and its configurations with:
