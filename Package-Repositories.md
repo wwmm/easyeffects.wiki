@@ -6,6 +6,12 @@ Please note that anyone can create a repository and add the necessary informatio
 
 If you are having any issues that you suspect are specific to your installation method, please contact the respective package maintainer, as listed on this page.
 
+## List of packages in repositories
+
+<a href="https://repology.org/project/easyeffects/versions">
+    <img src="https://repology.org/badge/vertical-allrepos/easyeffects.svg" alt="Packaging status">
+</a>
+
 ## Arch Linux
 
 To install [easyeffects](https://www.archlinux.org/packages/community/x86_64/easyeffects/) on Arch, run:
