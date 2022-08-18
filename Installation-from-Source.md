@@ -98,3 +98,21 @@ meson _build --prefix=/tmp/pe
 cd _build
 ninja install
 ```
+
+## Build and run without installing
+
+### Compile Schemas & Make Executable
+
+This will compile the glib schemas and generate EasyEffects executable:
+```
+glib-compile-schemas data/schemas
+meson _build
+cd _build
+ninja
+```
+### Run EasyEffects from build directory
+
+You can now run EasyEffects directly from the build directory:
+```
+GSETTINGS_SCHEMA_DIR=data/schemas ./_build/src/easyeffects
+```
