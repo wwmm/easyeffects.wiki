@@ -1,5 +1,11 @@
 # Translating EasyEffects
 
+## Weblate
+
+You can translate EasyEffects [using weblate](https://hosted.weblate.org/engage/easyeffects/) which makes it possible to translate from your browser. Simply register and start translating.
+
+If you would like to follow a more manual process, and directly interact with the files and make changes with git, continue reading.
+
 ## Adding a New Language
 
 Base the new language on the `easyeffects.pot` file. Substitute "`langcode`" with your [language code](https://www.gnu.org/software/gettext/manual/html_node/Language-Codes.html). For more information about the preferred language code format see: [ISO 639](https://en.wikipedia.org/wiki/ISO_639).
