@@ -37,11 +37,13 @@ flatpak install flathub com.github.wwmm.easyeffects
 
 The Flatpak manifest can be found here: <https://github.com/flathub/com.github.wwmm.easyeffects>
 
-## Flatpak CI Bundles
+## CI Bundles
 
-Flatpak bundles are produced for every push to master, and every push to PRs. You can find these in the actions tab on Github. 
+Flatpak bundles and Arch packages are produced for every push to master, and every push to PRs. Links are provided by a bot in PRs, and from the actions tab for pushes to master ([or can be viewed here](https://nightly.link/wwmm/easyeffects/workflows/CI.yaml/master)). 
 
-These are meant for development/testing, are not supported and cannot be automatically updated. If you want the supported and stable Flatpak experience, install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#flatpak).
+These are meant for development/testing, are not supported and the Flatpak bundles are not automatically updated. 
+
+If you want the supported and stable Flatpak or Arch package experience, install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#flatpak) or the [Arch build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories/_edit#arch-linux).
 
 ## Gentoo
 
