@@ -43,7 +43,7 @@ Flatpak bundles and Arch packages are produced for every push to master, and eve
 
 These are meant for development/testing, are not supported and the Flatpak bundles are not automatically updated. 
 
-If you want the supported and stable Flatpak or Arch package experience, install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#flatpak) or the [Arch build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories/_edit#arch-linux).
+If you want the supported and stable Flatpak or Arch package experience, install the normal [Flatpak build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#flatpak) or the [Arch build](https://github.com/wwmm/easyeffects/wiki/Package-Repositories#arch-linux).
 
 ## Gentoo
 
