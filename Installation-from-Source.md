@@ -37,7 +37,7 @@ flatpak-builder build-dir --user --install util/flatpak/com.github.wwmm.easyeffe
 Important: To use Linux Studio Plugins, Zam Plugins, and MDA Plugins you will have to install the Flatpak plugin packages separately. They are available from Flathub, and are automatically installed when installing the stable Flathub package.
 
 ```
-flatpak install flathub org.freedesktop.LinuxAudio.Plugins.LSP//21.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//21.08 org.freedesktop.LinuxAudio.Plugins.MDA//21.08
+flatpak install flathub org.freedesktop.LinuxAudio.Plugins.LSP//22.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//22.08 org.freedesktop.LinuxAudio.Plugins.MDA//22.08
 ```
 
 You can remove the Flatpak build and its configurations with:
