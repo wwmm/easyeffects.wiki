@@ -19,13 +19,13 @@ sudo dnf builddep easyeffects
 
 ## GNOME Builder
 
-The canonical EasyEffects Flatpak manifest is contained in this repository, so you can clone the repository to easily test builds with GNOME Builder's "build" and "run" buttons. It is recommended to install GNOME Builder from Flathub.
+You can clone the repository, and then easily test builds with GNOME Builder's "build" and "run" buttons. It is recommended to install GNOME Builder from Flathub. 
 
-Note many Plugins do not currently work when running GNOME Builder Flatpak builds due to GNOME Builder limitations/use of Flatpak runtime extensions.
+Note many Plugins do not currently work when running GNOME Builder Flatpak builds due to GNOME Builder limitations/use of Flatpak runtime extensions. To workaround this issue, follow the below instructions to install with `flatpak-builder` manually.
 
 ## Flatpak
 
-If you need to fully install a Flatpak for testing you can build it without GNOME Builder, instead using `flatpak-builder` directly. Note it is also possible to export a build from GNOME Builder.
+If you need to fully install a Flatpak for testing, and/or want the plugins to fully work, you can build it without GNOME Builder. Instead you can use `flatpak-builder` directly.
 
 Ensure `flatpak` and `flatpak-builder` are installed and available on your system. If it is not installed, you can find detailed installation instructions at https://flatpak.org/setup/.
 
@@ -40,9 +40,14 @@ Important: To use Linux Studio Plugins, Zam Plugins, and MDA Plugins you will ha
 flatpak install flathub org.freedesktop.LinuxAudio.Plugins.LSP//22.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//22.08 org.freedesktop.LinuxAudio.Plugins.MDA//22.08
 ```
 
+You can run the build with:
+```
+flatpak run com.github.wwmm.easyeffects.Devel
+```
+
 You can remove the Flatpak build and its configurations with:
 ```
-flatpak remove com.github.wwmm.easyeffects --delete-data
+flatpak remove com.github.wwmm.easyeffects.Devel --delete-data
 ```
 
 Note the canonical copy of the Flatpak manifest is kept at https://github.com/wwmm/easyeffects. The downstream repo https://github.com/flathub/com.github.wwmm.easyeffects contains a slighly modified copy of part of the manifest (needed due to Flathub requiring the manifest in the root directory).
