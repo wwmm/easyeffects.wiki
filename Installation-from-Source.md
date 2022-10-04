@@ -23,7 +23,7 @@ You can clone the repository, and then easily test builds with GNOME Builder's "
 
 Note many Plugins do not currently work when running GNOME Builder Flatpak builds due to GNOME Builder limitations/use of Flatpak runtime extensions. To workaround this issue, follow the below instructions to install with `flatpak-builder` manually.
 
-## Flatpak
+## Flatpak-builder
 
 If you need to fully install a Flatpak for testing, and/or want the plugins to fully work, you can build it without GNOME Builder. Instead you can use `flatpak-builder` directly.
 
