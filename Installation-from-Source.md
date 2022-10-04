@@ -19,7 +19,7 @@ sudo dnf builddep easyeffects
 
 ## GNOME Builder
 
-The canonical EasyEffects Flatpak manifest is contained in this repository, so you can clone the repository to easily test builds with GNOME Builder's "build" and "run" buttons. It is recommended instal GNOME Builder from Flathub.
+The canonical EasyEffects Flatpak manifest is contained in this repository, so you can clone the repository to easily test builds with GNOME Builder's "build" and "run" buttons. It is recommended to install GNOME Builder from Flathub.
 
 Note many Plugins do not currently work with GNOME Builder Flatpak builds due to GNOME Builder limitations/use of Flatpak runtime extensions.
 
