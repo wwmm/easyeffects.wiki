@@ -1,4 +1,4 @@
-If you are a casual user simply searching for some bass boost, or you don't want to dive in the thousand of thousand options that EasyEffects (previously known as PulseEffects) offers, you'll be happy knowing that some users has created some presets, and maybe you could find the one you are searching for.
+If you are a casual user simply searching for some bass boost, or you don't want to dive in the thousand of thousand options that EasyEffects (previously known as PulseEffects) offers, you'll be happy knowing that some users have created some presets, and maybe you could find the one you are searching for.
 
 Note: there are some PulseEffects-specific presets listed [here](https://github.com/wwmm/easyeffects/wiki/PulseEffects-Wiki#community-presets).
 
