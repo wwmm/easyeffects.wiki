@@ -9,7 +9,8 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/Rabcor/Heavy-Bass-EE
 - https://github.com/servimo/AAAAAAAaaaaa (for earbuds)
 - https://gist.github.com/sebastian-de/648555c1233fdc6688c0a224fc2fca7e (for Lenovo Thinkpad P14s Gen 2 AMD built-in speakers)
-- https://github.com/soonan5/pulseeffects-presets (HQ EQ presets and templates like vlc or zx110)
+- https://github.com/soonan5/pulseeffects-presets
+- https://github.com/soonan5/easyeffects-presets-by-soonan5 (HQ presets for EasyEffects 6.3.0)
 
 Below is a list containing some presets (for input - microphone):
 - https://gist.github.com/MateusRodCosta/a10225eb132cdcb97d7c458526f93085 (Improved microphone preset, based on [this Fedora Magazine article](https://fedoramagazine.org/tune-up-your-sound-with-pulseeffects-microphones/). Focused on Male voices, with Noise Reduction enabled. Can most likely be modified to work with non-male voices.)
