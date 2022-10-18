@@ -162,7 +162,7 @@ The following are the presets for Legacy PulseEffects (for output - speakers):
 - https://github.com/nick87720z/pulseeffect-dev-preset (device correction presets)
 - https://github.com/herobrine30396/Pulseeffects-music-EQ (Crisp sound and bass-boosted)
 - https://github.com/Rabcor/Heavy-Bass-EE/tree/pulseeffects
-- https://github.com/soonan5/pulseeffects-presets (HQ presets for PulseEffects 4.7.1)
+- https://github.com/soonan5/pulseeffects-presets-by-soonan5 (HQ presets for PulseEffects 4.7.1)
 - https://github.com/soonan5/easyeffects-presets-by-soonan5 (HQ presets for EasyEffects 6.3.0)
 
 The following are the presets for Legacy PulseEffects (for input - microphone):
