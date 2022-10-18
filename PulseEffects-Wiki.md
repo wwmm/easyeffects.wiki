@@ -153,6 +153,9 @@ Some of these are older questions that might not apply to EasyEffects, but maybe
 If you are a casual user simply searching for some bass boost, or you don't want to dive in the thousand of thousand options that PulseEffects offers, you'll be happy knowing that some users has created some presets, and maybe you could find the one you are searching for.
 
 The following are the presets for Legacy PulseEffects (for output - speakers):
+
+- https://github.com/soonan5/easyeffects-presets-by-soonan5 (HQ presets for EasyEffects 6.3.0)
+- https://github.com/soonan5/pulseeffects-presets-by-soonan5 (HQ presets for PulseEffects 4.7.1)
 - https://github.com/rkdhanda/PulseEffects-Preset
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
 - https://github.com/eedeidk/PulseAudio-IRSs
@@ -162,8 +165,6 @@ The following are the presets for Legacy PulseEffects (for output - speakers):
 - https://github.com/nick87720z/pulseeffect-dev-preset (device correction presets)
 - https://github.com/herobrine30396/Pulseeffects-music-EQ (Crisp sound and bass-boosted)
 - https://github.com/Rabcor/Heavy-Bass-EE/tree/pulseeffects
-- https://github.com/soonan5/pulseeffects-presets-by-soonan5 (HQ presets for PulseEffects 4.7.1)
-- https://github.com/soonan5/easyeffects-presets-by-soonan5 (HQ presets for EasyEffects 6.3.0)
 
 The following are the presets for Legacy PulseEffects (for input - microphone):
 - https://gist.github.com/Mlocik97/03c87007af2a4af4ffc2f464e1e2b640 (laptops integrated mic)
