@@ -53,9 +53,8 @@ If you want the supported and stable Flatpak or Arch package experience, install
 
 ## Gentoo
 
-Packages provided by [prometheanfire](https://github.com/prometheanfire).
-Todo is this still correct?
-
+To install [easyeffects](https://packages.gentoo.org/packages/media-sound/easyeffects) on Gentoo, run:
 ```
 emerge media-sound/easyeffects
 ```
+Packages provided by [prometheanfire](https://github.com/prometheanfire).
