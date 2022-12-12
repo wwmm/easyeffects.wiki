@@ -108,7 +108,7 @@ ninja install
 
 ### Compile Schemas & Make Executable
 
-This will compile the glib schemas and generate EasyEffects executable:
+Inside Easyeffects source code folder run the commands below. They will compile the glib schemas and generate EasyEffects executable:
 ```
 glib-compile-schemas data/schemas
 meson _build
