@@ -154,8 +154,7 @@ If you are a casual user simply searching for some bass boost, or you don't want
 
 The following are the presets for Legacy PulseEffects (for output - speakers):
 
-- https://github.com/soonan5/easyeffects-presets-by-soonan5 (HQ presets for EasyEffects 6.3.0)
-- https://github.com/soonan5/pulseeffects-presets-by-soonan5 (HQ presets for PulseEffects 4.7.1)
+- https://github.com/p-chan5/EasyPulse (A collection of HQ presets for EasyEffects and PulseEffects / previously known as easyeffects/pulseeffects-presets-by-soonan5)
 - https://github.com/rkdhanda/PulseEffects-Preset
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
 - https://github.com/eedeidk/PulseAudio-IRSs
