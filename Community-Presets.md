@@ -3,7 +3,7 @@ If you are a casual user simply searching for some bass boost, or you don't want
 Note: there are some PulseEffects-specific presets listed [here](https://github.com/wwmm/easyeffects/wiki/PulseEffects-Wiki#community-presets).
 
 Below is a list of repositories containing some presets (for output - speakers):
-- https://github.com/p-chan5/EasyPulse (A complete set of HQ presets for EasyEffects and PulseEffects)
+- https://github.com/p-chan5/EasyPulse (A set of HQ presets for EasyEffects and PulseEffects)
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
 - https://github.com/JackHack96/EasyEffects-Presets
 - https://github.com/EvoXCX/EasyEffect-Preset (OpenEQ Equalizer)
