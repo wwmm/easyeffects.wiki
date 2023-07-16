@@ -2,7 +2,7 @@ If you are a GNOME user and want to switch between your presets easily without o
 
 ![Extension](https://github.com/ulville/eepresetselector/blob/master/screenshots/screenshot.png?raw=true)
 
-It basicly adds a button to your top panel. Then you can click on it to see your available presets and click one to activate it without opening EasyEffects window.
+It basicly adds a button to your top panel. Then you can click on it to see your available presets and click one to activate it without opening EasyEffects window. It also adds keyboard shortcuts to cycle through available input and output presets. Those can be set from extensions preferences window. Default keybindings are <kbd><kbd>Ctrl</kbd> + <kbd>Super</kbd> + <kbd>o</kbd></kbd> for output and <kbd><kbd>Ctrl</kbd> + <kbd>Super</kbd> + <kbd>i</kbd></kbd> for input presets.
 
 ## Installation
 
