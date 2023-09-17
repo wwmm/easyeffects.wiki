@@ -58,3 +58,9 @@ To install [easyeffects](https://packages.gentoo.org/packages/media-sound/easyef
 emerge media-sound/easyeffects
 ```
 Packages provided by [prometheanfire](https://github.com/prometheanfire).
+
+## NixOS
+
+Add to your [home-manager](https://github.com/nix-community/home-manager) configuration: `services.easyeffects.enable = true;`
+
+And to `configuration.nix`: `programs.dconf.enable = true;`
