@@ -8,9 +8,15 @@ It basicly adds a button to your top panel. Then you can click on it to see your
 
 ### From GNOME Extensions Website
 
-You can install the latest version directly from the [GNOME Extensions website](https://extensions.gnome.org/extension/4907/easyeffects-preset-selector/). To be able to install extensions from extensions website, you need to have:
-  1. `chrome-gnome-shell` package (from your package manager) (regardless of what you use as browser firefox or chromium based this package works for all of them)
-  2. GNOME Shell Integration add-on for your browser - [for chromium](https://chrome.google.com/webstore/detail/gnome-shell-integration/gphhapmejobijbbhgpjhcjognlahblep) , [for firefox](https://addons.mozilla.org/tr/firefox/addon/gnome-shell-integration/)
+You can install the latest version directly from the [GNOME Extensions website](https://extensions.gnome.org/extension/4907/easyeffects-preset-selector/)
+
+[<img src="https://raw.githubusercontent.com/andyholmes/gnome-shell-extensions-badge/master/get-it-on-ego.svg?sanitize=true" height="128" align="middle">](https://extensions.gnome.org/extension/4907/easyeffects-preset-selector/)
+
+-   To be able to install extensions from extensions website, you need to have:
+
+    1. `gnome-browser-connector` package (from your package manager)
+    2. GNOME Shell Integration add-on for your browser - [for chromium](https://chrome.google.com/webstore/detail/gnome-shell-integration/gphhapmejobijbbhgpjhcjognlahblep) , [for firefox](https://addons.mozilla.org/tr/firefox/addon/gnome-shell-integration/)
+
 
 ### Manual Installation
 
