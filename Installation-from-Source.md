@@ -29,6 +29,11 @@ If you need to fully install a Flatpak for testing, and/or want the plugins to f
 
 Ensure `flatpak` and `flatpak-builder` are installed and available on your system. If it is not installed, you can find detailed installation instructions at https://flatpak.org/setup/.
 
+First ensure the flathub repo is added to your user flatpak installation:
+```
+flatpak remote-add --user --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
+
 Within this repo:
 ```
 flatpak-builder build-dir --install-deps-from=flathub --user --install util/flatpak/com.github.wwmm.easyeffects.Devel.json --force-clean --ccache
