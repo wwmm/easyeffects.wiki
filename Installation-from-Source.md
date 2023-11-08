@@ -42,7 +42,7 @@ flatpak-builder build-dir --install-deps-from=flathub --user --install util/flat
 Important: To use Linux Studio Plugins, Zam Plugins, and MDA Plugins you will have to install the Flatpak plugin packages separately. They are available from Flathub, and are automatically installed when installing the stable Flathub package.
 
 ```
-flatpak install flathub org.freedesktop.LinuxAudio.Plugins.Calf//22.08 org.freedesktop.LinuxAudio.Plugins.LSP//22.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//22.08 org.freedesktop.LinuxAudio.Plugins.MDA//22.08
+flatpak install flathub org.freedesktop.LinuxAudio.Plugins.Calf//23.08 org.freedesktop.LinuxAudio.Plugins.LSP//23.08 org.freedesktop.LinuxAudio.Plugins.ZamPlugins//23.08 org.freedesktop.LinuxAudio.Plugins.MDA//23.08
 ```
 
 You can run the build with:
