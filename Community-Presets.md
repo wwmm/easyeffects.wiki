@@ -13,6 +13,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/FaridZelli/EasyEffects-Pavilionx360 (for HP Pavilion x360 built-in speakers)
 - https://github.com/sebastian-de/easyeffects-thinkpad-unsuck (for Lenovo Thinkpad P14s Gen 2 AMD built-in speakers)
 - https://github.com/BayouGuru67/EasyEffects_Presets (A variety of Media/HTPC-oriented output effects presets primarily designed for larger A/V/speaker systems)
+- https://gitlab.com/lukasfink1/easyeffects-presets (for Lenovo ThinkPad X1 Yoga Gen2 built-in speakers)
 
 Below is a list containing some presets (for input - microphone):
 - https://gist.github.com/MateusRodCosta/a10225eb132cdcb97d7c458526f93085 (Improved microphone preset, based on [this Fedora Magazine article](https://fedoramagazine.org/tune-up-your-sound-with-pulseeffects-microphones/). Focused on Male voices, with Noise Reduction enabled. Can most likely be modified to work with non-male voices.)
