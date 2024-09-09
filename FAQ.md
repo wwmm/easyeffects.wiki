@@ -70,3 +70,9 @@ If your desktop does not yet have support, you can temporarily use the dark mode
 In that case, you can manually add an autostart file [as described here](https://github.com/flathub/com.github.wwmm.easyeffects/issues/3#issuecomment-908632842).
 
 In case you accidentally denied background access to EasyEffects, run `flatpak permission-reset com.github.wwmm.easyeffects` to let EasyEffects ask again for the background portal.
+
+---
+
+**Question 9** - Can I set up a default profile for Autoloading with new/unknown devices?
+
+**Answer:** This is currently not supported. See [1359](https://github.com/wwmm/easyeffects/issues/1359) for a discussion of this feature.
