@@ -15,7 +15,7 @@ You can install the latest version directly from the [GNOME Extensions website](
 -   To be able to install extensions from extensions website, you need to have:
 
     1. `gnome-browser-connector` package (from your package manager)
-    2. GNOME Shell Integration add-on for your browser - [for chromium](https://chrome.google.com/webstore/detail/gnome-shell-integration/gphhapmejobijbbhgpjhcjognlahblep) , [for firefox](https://addons.mozilla.org/tr/firefox/addon/gnome-shell-integration/)
+    2. GNOME Shell Integration add-on for your browser - [for chromium](https://chrome.google.com/webstore/detail/gnome-shell-integration/gphhapmejobijbbhgpjhcjognlahblep) , [for firefox](https://addons.mozilla.org/en/firefox/addon/gnome-shell-integration/)
 
 
 ### Manual Installation
