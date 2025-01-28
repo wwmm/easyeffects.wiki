@@ -16,7 +16,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://gitlab.com/lukasfink1/easyeffects-presets (for Lenovo ThinkPad X1 Yoga Gen2 built-in speakers)
 
 Below is a list containing some presets (for input - microphone):
-- https://gist.github.com/MateusRodCosta/a10225eb132cdcb97d7c458526f93085 (Improved microphone preset, based on [this Fedora Magazine article](https://fedoramagazine.org/tune-up-your-sound-with-pulseeffects-microphones/). Focused on Male voices, with Noise Reduction enabled. Can most likely be modified to work with non-male voices.)
+- [jtrv/Masc NPR Voice + Noise Reduction.json](https://gist.github.com/jtrv/47542c8be6345951802eebcf9dc7da31) (NPR-like tuning for masculine voices + noise reduction. Can be modified for feminine voices.)
 
 # Installation
 You can use the `Import Preset` button that is beside the `Add` preset button. But you can also do the process manually. Just copy the `.preset` files into the `EasyEffects` directory you can find in the local `config` directory. The location of that directory depends on how you installed the package. If you installed it through Flatpak, you can find it in `~/.var/app/com.github.wwmm.easyeffects/config/easyeffects`, or if you used the PPA for Ubuntu (or the AUR package for Arch) it should be `~/.config/easyeffects/output` and `~/.config/easyeffects/input` respectively.
