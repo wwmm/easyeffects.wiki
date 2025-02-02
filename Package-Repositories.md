@@ -14,7 +14,7 @@ If you are having any issues that you suspect are specific to your installation 
 
 ## Arch Linux
 
-To install [easyeffects](https://www.archlinux.org/packages/community/x86_64/easyeffects/) on Arch, run:
+To install [easyeffects](https://archlinux.org/packages/extra/x86_64/easyeffects/) on Arch, run:
 ```
 sudo pacman -S easyeffects
 ```
