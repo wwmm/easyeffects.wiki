@@ -14,6 +14,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/sebastian-de/easyeffects-thinkpad-unsuck (for Lenovo Thinkpad P14s Gen 2 AMD built-in speakers)
 - https://github.com/BayouGuru67/EasyEffects_Presets (A variety of Media/HTPC-oriented output effects presets primarily designed for larger A/V/speaker systems)
 - https://gitlab.com/lukasfink1/easyeffects-presets (for Lenovo ThinkPad X1 Yoga Gen2 built-in speakers)
+- https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (for Logitech Z333/337 speakers)
 
 Below is a list containing some presets (for input - microphone):
 - [jtrv/Masc NPR Voice + Noise Reduction.json](https://gist.github.com/jtrv/47542c8be6345951802eebcf9dc7da31) (NPR-like tuning for masculine voices + noise reduction. Can be modified for feminine voices.)
