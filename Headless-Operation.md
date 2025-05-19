@@ -42,4 +42,5 @@ Now the service can be started and enabled so EasyEffects is run on user login.
 systemctl --user daemon-reload
 systemctl --user start easyeffects-xvfb
 systemctl --user enable easyeffects-xvfb
+journalctl --user -u easyeffects-xvfb
 ```
