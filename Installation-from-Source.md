@@ -6,7 +6,7 @@ All commands on this page, unless otherwise specified, are expected to be run as
 
 ### Arch Linux
 
-Arch Linux includes a [package and PKGBUILD](https://archlinux.org/packages/community/x86_64/easyeffects/) in Community Repository.
+Arch Linux includes a [package and PKGBUILD](https://archlinux.org/packages/extra/x86_64/easyeffects/) in Extra Repository.
 
 Run `sudo pacman -S easyeffects` to install binary package.
 
