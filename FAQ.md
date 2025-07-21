@@ -79,14 +79,16 @@ In case you accidentally denied background access to EasyEffects, run `flatpak p
 
 ---
 
-**Question 10** - Why is the Deep Noise Remover effect missing for me on Fedora?
+**Question 10** - Why is the Deep Noise Remover effect showing as not available/not installed for me on Fedora?
 
-**Answer:** The shared library, `libdeep_filter_ladspa.so`, is not available via the official Fedora RPM or Flatpak repositories. If you're using the Flatpak version of EasyEffects, enabling Flathub as a repository and reinstalling it via Flathub should fix the issue.
+**Answer:** The LADSPA version of DeepFilterNet's shared library, `libdeep_filter_ladspa.so`, is not available via the official Fedora RPM or Flatpak repositories. 
 
-If you've installed easyeffects via the official Fedora RPM repository, you can manually install the shared library: 
+If you're using the Flatpak version of EasyEffects, enabling Flathub as a repository and reinstalling it via Flathub should fix the issue.
+
+If you've installed EasyEffects via the official Fedora RPM repository, you can manually install the shared library: 
 
 1. Download the DeepFilterNet's LADSPA file from its repository: https://github.com/Rikorose/DeepFilterNet/releases/download/v0.5.6/libdeep_filter_ladspa-0.5.6-x86_64-unknown-linux-gnu.so
-2. Copy the libdeep_filter_ladspa-0.5.6-x86_64-unknown-linux-gnu.so to the path `/usr/lib64/ladspa/libdeep_filter_ladspa.so`
+2. Copy the file `libdeep_filter_ladspa-0.5.6-x86_64-unknown-linux-gnu.so` to the path `/usr/lib64/ladspa/libdeep_filter_ladspa.so`
 
 After restarting EasyEffects, the effect should then be available. 
 
