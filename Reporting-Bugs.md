@@ -73,7 +73,7 @@ Install necesssary debug packages:
 flatpak update -y
 flatpak install com.github.wwmm.easyeffects.Debug//stable -y
 flatpak install org.kde.Sdk//6.10 -y
-flatpak install org.kde.Debug//6.10 -y
+flatpak install org.kde.Sdk.Debug//6.10 -y
 ```
 
 Get the coredump:
