@@ -4,7 +4,7 @@
 
 1. Distribution and Desktop Environment.
 2. How you installed EasyEffects (Flatpak or distribution-specific package).
-3. Messages printed by EasyEffects when executed from command line in debug mode `G_MESSAGES_DEBUG=easyeffects easyeffects` (first of all, execute `easyeffects -q` to ensure EasyEffects service is terminated before relaunching). If the installation was done through Flatpak the command to get logs is `G_MESSAGES_DEBUG=easyeffects flatpak run com.github.wwmm.easyeffects`
+3. Messages printed by EasyEffects when executed from command line in debug mode `easyeffects --debug` (first of all, execute `easyeffects -q` to ensure EasyEffects service is terminated before relaunching). If the installation was done through Flatpak the command to get logs is `flatpak run com.github.wwmm.easyeffects --debug`
 4. The output of the command `pw-dump`.
 5. Screenshots of Pavucontrol tabs.
 
