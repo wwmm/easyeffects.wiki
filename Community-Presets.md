@@ -21,7 +21,7 @@ Below is a list containing some presets (for input - microphone):
 - [jtrv/Masc NPR Voice + Noise Reduction.json](https://gist.github.com/jtrv/47542c8be6345951802eebcf9dc7da31) (NPR-like tuning for masculine voices + noise reduction. Can be modified for feminine voices.)
 
 # Installation
-You can use the `Import Preset` button that is beside the `Add` preset button. But you can also do the process manually. Just copy the `.preset` files into the `EasyEffects` directory you can find in the local `config` directory. The location of that directory depends on how you installed the package. If you installed it through Flatpak, you can find it in `~/.var/app/com.github.wwmm.easyeffects/config/easyeffects`, or if you used the PPA for Ubuntu (or the AUR package for Arch) it should be `~/.config/easyeffects/output` and `~/.config/easyeffects/input` respectively.
+You can use the `Import Preset` button that is beside the `Add` preset button. But you can also do the process manually. Just copy the `.preset` files into the `EasyEffects` directory you can find in the local `config` directory. The location of that directory depends on how you installed the package. If you installed it through Flatpak, you can find it in `~/.var/app/com.github.wwmm.easyeffects/config/easyeffects`, or if you used the PPA for Ubuntu (or the AUR package for Arch) it should be `~/.local/share/easyeffects/output` and `~/.local/share/easyeffects/input` respectively.
 
 # Converting PulseEffects presets to EasyEffects presets
 Due to changes in [EasyEffects 6.0.0](https://github.com/wwmm/easyeffects/blob/master/CHANGELOG.md#600) preset structure changed a little. Thanks to AbsurdlySuspicious, there is a bash shell script converter that can
