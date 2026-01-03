@@ -88,18 +88,14 @@ See the [official instructions for getting meson](http://mesonbuild.com/Getting-
 
 ## Build and run without installing
 
-### Compile Schemas & Make Executable
+### Run EasyEffects from build directory
 
-Inside Easyeffects source code folder run the commands below. They will compile the glib schemas and generate EasyEffects executable:
+Inside Easyeffects source code folder run the commands below:
 ```
 mkdir build
 cd build
 cmake -DCMAKE_INSTALL_PREFIX=/usr/local -G Ninja ..
 ninja
-```
-### Run EasyEffects from build directory
-
-You can now run EasyEffects directly from the build directory:
-```
-./build/src/easyeffects
+cd src
+./easyeffects
 ```
