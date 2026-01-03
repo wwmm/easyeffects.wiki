@@ -77,37 +77,14 @@ git checkout v6.2.0
 ## Build & Install
 
 ```
-meson _build --prefix=/usr
-sudo ninja -C _build install
-```
-
-**Note:** *If you get the error: `wrong parameters to Project(), minimum project name and one language is required` you need a newer version of Meson. If one is not provided by your distribution you may install a newer one with `pip3`.
-
-```
-sudo pip3 install meson
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local -G Ninja ..
+ninja
+sudo ninja install
 ```
 
 See the [official instructions for getting meson](http://mesonbuild.com/Getting-meson.html) for more information.
-
-### Installing into a specific directory
-
-This is useful if you are creating a package for a distribution. Substitute `$pkgdir` with a directory into which you wish to install the files.
-
-```
-meson _build --prefix=/usr
-env DESTDIR="$pkgdir" ninja -C _build install
-```
-
-If your distribution of choice provides a package you will have to remember to
-remove all the files you just added or it could cause conflicts with the package
-manager. To avoid this headache you can [run EasyEffects without
-installing it on the system](https://github.com/wwmm/easyeffects/wiki/Run-Directly-from-Repository#run-without-installing) or build in the *temp* folder:
-
-```
-meson _build --prefix=/tmp/pe
-cd _build
-ninja install
-```
 
 ## Build and run without installing
 
@@ -115,14 +92,14 @@ ninja install
 
 Inside Easyeffects source code folder run the commands below. They will compile the glib schemas and generate EasyEffects executable:
 ```
-glib-compile-schemas data/schemas
-meson _build
-cd _build
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local -G Ninja ..
 ninja
 ```
 ### Run EasyEffects from build directory
 
 You can now run EasyEffects directly from the build directory:
 ```
-GSETTINGS_SCHEMA_DIR=data/schemas ./_build/src/easyeffects
+./build/src/easyeffects
 ```
