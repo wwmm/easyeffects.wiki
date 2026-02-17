@@ -93,3 +93,9 @@ If you've installed EasyEffects via the official Fedora RPM repository, you can 
 After restarting EasyEffects, the effect should then be available. 
 
 See issue [!3469](https://github.com/wwmm/easyeffects/issues/3469), specifically [balcala's comment](https://github.com/wwmm/easyeffects/issues/3469#issuecomment-2566185201) which contains more information.
+
+---
+
+**Question 11** - Why does EasyEffects randomly close for me?
+
+**Answer:** This can be caused by a variety of reasons many of which can be hard to pinpoint. One way to get around these issues is to [let systemd manage EasyEffects](https://github.com/wwmm/easyeffects/wiki/Headless-Operation). This workaround has a few drawbacks: This will make EasyEffects start on boot and to open the EasyEffects window you must first quit EasyEffects from the system tray then open it again.
