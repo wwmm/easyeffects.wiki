@@ -98,4 +98,4 @@ See issue [!3469](https://github.com/wwmm/easyeffects/issues/3469), specifically
 
 **Question 11** - Why does EasyEffects randomly close for me?
 
-**Answer:** This can be caused by a variety of reasons many of which can be hard to pinpoint. One way to get around these issues is to [let systemd manage EasyEffects.](https://github.com/wwmm/easyeffects/discussions/4866) see This workaround has a few drawbacks: This will make EasyEffects start on boot and to open the EasyEffects window you must first quit EasyEffects from the system tray then open it again.
+**Answer:** This can be caused by a variety of reasons many of which can be hard to pinpoint. One way to get around these issues is to [let systemd manage EasyEffects.](https://github.com/wwmm/easyeffects/discussions/4866)
