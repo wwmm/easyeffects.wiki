@@ -28,3 +28,6 @@ Due to changes in [EasyEffects 6.0.0](https://github.com/wwmm/easyeffects/blob/m
 convert all your presets. Just run `bash convert.sh *.json` in directory with presets and it will convert the entire directory. (Note: it requires `jq` and `perl` installed.)
 
 The script is provided in this issue comment: https://github.com/wwmm/easyeffects/issues/1013#issuecomment-880929524.
+
+# Converting Dolby Atmos presets to EasyEffects presets
+If your computer ships with Dolby Atmos on Windows, https://github.com/antoinecellerier/speaker-tuning-to-easyeffects is an attempt at automating conversion from the relevant Dolby Atmos DAX3 profiles to Easy Effects. It's not a perfect match but gets you a reasonable starting point.
