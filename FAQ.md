@@ -8,22 +8,15 @@
 
 **Answer:** 
 
-As of version 6.2.0 EasyEffects uses the Color Scheme portal to automatically follow your system's dark mode preference. A GTK theme is not relevant or required for this to work. However, the Color Scheme portal requires desktop support. 
+EasyEffects uses the Color Scheme portal to automatically follow your system's dark mode preference.
 
 ##### On KDE Plasma 5.24 or later:
 
-Go to System Settings and set light or dark theme which EasyEffects will follow.
-
-xdg-desktop-portal >= 1.12.0  
-xdg-desktop-portal-kde >= 5.24.0  
-xdg-desktop-portal-gtk >= 1.12.0 (only Flatpak EasyEffects needs this for correct font rendering)  
+Go to System Settings and set light or dark theme which EasyEffects will follow. 
 
 ##### On GNOME 42 or later:
 
 You can set light or dark within GNOME Settings which EasyEffects will follow. 
-
-xdg-desktop-portal >= 1.12.0  
-xdg-desktop-portal-gnome >= 42  
 
 ##### On elementary OS 6.1 or later:
 
