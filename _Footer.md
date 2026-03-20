@@ -1,2 +1,2 @@
 545905
-![apples](https://github.com/user-attachments/assets/d011752f-1246-4593-b2fe-91fec1e6b793)
+![apples](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCIuEDuvpj99rpEsiJ41Y0P8Mc3wU9M71k9g&s)
