@@ -4,7 +4,7 @@ Note: there are some PulseEffects-specific presets listed [here](https://github.
 
 Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/Bundy01/EasyEffects-Presets (Bose, Music, Sony and Video)
-- https://github.com/p-chan5/EasyPulse (A set of HQ presets for EasyEffects and PulseEffects)
+- https://github.com/p-chan5/EasyPulse (HQ Easy Effects presets for headphones)
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
 - https://github.com/JackHack96/EasyEffects-Presets
 - https://github.com/EvoXCX/EasyEffect-Preset (OpenEQ Equalizer)
