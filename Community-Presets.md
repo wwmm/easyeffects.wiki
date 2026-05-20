@@ -31,3 +31,6 @@ The script is provided in this issue comment: https://github.com/wwmm/easyeffect
 
 # Converting Dolby Atmos presets to EasyEffects presets
 If your computer ships with Dolby Atmos on Windows, https://github.com/antoinecellerier/speaker-tuning-to-easyeffects is an attempt at automating conversion from the relevant Dolby Atmos DAX3 profiles to Easy Effects. It's not a perfect match but gets you a reasonable starting point.
+
+# Converting PEACE Equalizer presets to EasyEffects presets
+If you are moving from Windows to Linux, take your PEACE Equalizer presets with you. [Convert PEACE to Easy Effects](https://github.com/m1lhaus/convert-peace-to-easyeffects) script lets you easily convert your existing custom equalizer presets, headphone and speaker corrections you built over the years on Windows to EasyEffects. 
