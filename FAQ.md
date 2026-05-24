@@ -92,3 +92,19 @@ See issue [!3469](https://github.com/wwmm/easyeffects/issues/3469), specifically
 **Question 11** - Why does EasyEffects randomly close for me?
 
 **Answer:** This can be caused by a variety of reasons many of which can be hard to pinpoint. One way to get around these issues is to [let systemd manage EasyEffects.](https://github.com/wwmm/easyeffects/discussions/4866)
+
+---
+
+**Question 12** - "Show native window" button doesn't do anything on flatpak version!
+
+**Answer:** Make sure that you have enabled the "Native window of effects" option in "Experimental Features" tab of Preferences window.
+
+If you still cannot open the native effect window, disable `wayland` and `fallback-x11` sockets:
+##### Using a GUI application ([Flatseal](https://flathub.org/en/apps/com.github.tchx84.Flatseal)):
+Uncheck the "Wayland windowing system" and "Fallback to X11 windowing system" buttons on Easyeffects' page.
+##### Using command line:
+Set the overrides with `flatpak override --user --nosocket=wayland --nosocket=fallback-x11 com.github.wwmm.easyeffects`.
+
+If you're using a [systemd service](https://github.com/wwmm/easyeffects/discussions/4866) to launch Easyeffects, make sure to include the overrides in its service file's `ExecStart` command, e.g.: `ExecStart=flatpak run --nosocket=wayland --nosocket=fallback-x11 --socket=x11 com.github.wwmm.easyeffects --hide-window --service-mode`.
+
+See issue [!5039](https://github.com/wwmm/easyeffects/issues/5039) for more information.
