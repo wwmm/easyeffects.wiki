@@ -16,6 +16,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://gitlab.com/lukasfink1/easyeffects-presets (for Lenovo ThinkPad X1 Yoga Gen2 built-in speakers)
 - https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (for Logitech Z333/337 speakers)
 - https://github.com/droidwayin/GentleDynamics (GentleDynamics preset shapes audio and deliver a dynamically balanced, detail-rich sound that evolves in real time with the incoming audio signal. Two presets for music and one for movie dialogue leveling.)
+- https://github.com/M0Rf30/easyeffects-presets (Curated EQ, bass, loudness, immersive dynamics, and headphone-virtualization presets — HeSuVi, EFOtech MLV, and SOFA HRTF datasets (MIT KEMAR, ARI, IRCAM LISTEN) — with a one-command installer and an AUR package, `easyeffects-m0rf30-presets`)
 
 Below is a list containing some presets (for input - microphone):
 - [jtrv/Masc NPR Voice + Noise Reduction.json](https://gist.github.com/jtrv/47542c8be6345951802eebcf9dc7da31) (NPR-like tuning for masculine voices + noise reduction. Can be modified for feminine voices.)
