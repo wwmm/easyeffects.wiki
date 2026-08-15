@@ -15,6 +15,7 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/BayouGuru67/Linux_Audio (A variety of Media/HTPC-oriented output effects presets primarily designed for larger speaker systems as well as other real-time HTPC audio processing options and information)
 - https://gitlab.com/lukasfink1/easyeffects-presets (for Lenovo ThinkPad X1 Yoga Gen2 built-in speakers)
 - https://gist.github.com/Mlocik97/4e50977f27404fa62bde2d5f44e24581 (for Logitech Z333/337 speakers)
+- https://github.com/FaridZelli/EasyEffects-NightOwl-Compressor (Quiet dialogue lift compressor for movies)
 - https://github.com/droidwayin/GentleDynamics (GentleDynamics preset shapes audio and deliver a dynamically balanced, detail-rich sound that evolves in real time with the incoming audio signal. Two presets for music and one for movie dialogue leveling.)
 - https://github.com/M0Rf30/easyeffects-presets (Curated EQ, bass, loudness, immersive dynamics, and headphone-virtualization presets — HeSuVi, EFOtech MLV, and SOFA HRTF datasets (MIT KEMAR, ARI, IRCAM LISTEN) — with a one-command installer and an AUR package, `easyeffects-m0rf30-presets`)
 
