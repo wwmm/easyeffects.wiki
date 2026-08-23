@@ -18,6 +18,8 @@ Below is a list of repositories containing some presets (for output - speakers):
 - https://github.com/FaridZelli/EasyEffects-NightOwl-Compressor (Quiet dialogue lift compressor for movies)
 - https://github.com/droidwayin/GentleDynamics (GentleDynamics preset shapes audio and deliver a dynamically balanced, detail-rich sound that evolves in real time with the incoming audio signal. Two presets for music and one for movie dialogue leveling.)
 - https://github.com/M0Rf30/easyeffects-presets (Curated EQ, bass, loudness, immersive dynamics, and headphone-virtualization presets — HeSuVi, EFOtech MLV, and SOFA HRTF datasets (MIT KEMAR, ARI, IRCAM LISTEN) — with a one-command installer and an AUR package, `easyeffects-m0rf30-presets`)
+- https://github.com/JackHack96/EasyEffects-Presets - Advanced Auto Gain works well on laptop speakers
+
 
 Below is a list containing some presets (for input - microphone):
 - [jtrv/Masc NPR Voice + Noise Reduction.json](https://gist.github.com/jtrv/47542c8be6345951802eebcf9dc7da31) (NPR-like tuning for masculine voices + noise reduction. Can be modified for feminine voices.)
