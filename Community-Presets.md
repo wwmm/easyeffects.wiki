@@ -3,6 +3,7 @@ If you are a casual user simply searching for some bass boost, or you don't want
 Note: there are some PulseEffects-specific presets listed [here](https://github.com/wwmm/easyeffects/wiki/PulseEffects-Wiki#community-presets).
 
 Below is a list of repositories containing EasyEffects presets (for output - speakers):
+- https://github.com/ahifi/mellowdEE (Easy Effects presets for dark speakers and bright earphones)
 - https://github.com/Bundy01/EasyEffects-Presets (Bose, Music, Sony and Video)
 - https://github.com/p-chan5/EasyPulse (HQ Easy Effects presets for headphones & earbuds)
 - https://github.com/Digitalone1/EasyEffects-Presets (Loudness Equalizer)
