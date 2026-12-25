@@ -21,6 +21,7 @@ Below is a list of repositories containing EasyEffects presets (for output - spe
 - https://github.com/droidwayin/GentleDynamics (GentleDynamics preset shapes audio and deliver a dynamically balanced, detail-rich sound that evolves in real time with the incoming audio signal. Two presets for music and one for movie dialogue leveling.)
 - https://github.com/M0Rf30/easyeffects-presets (Curated EQ, bass, loudness, immersive dynamics, and headphone-virtualization presets — HeSuVi, EFOtech MLV, and SOFA HRTF datasets (MIT KEMAR, ARI, IRCAM LISTEN) — with a one-command installer and an AUR package, `easyeffects-m0rf30-presets`)
 - https://github.com/JackHack96/EasyEffects-Presets - Advanced Auto Gain (works well on laptop speakers)
+- https://github.com/galstone578-ship-it/nightvolume-eq (low volume night listening, gaming footsteps, movie dialogue and vocal clarity eq presets)
 
 
 Below is a list containing EasyEffects presets (for input - microphone):
